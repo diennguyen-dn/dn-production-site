@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="vi" data-lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DN Production</title>
+<meta name="description" content="DN Production — studio video ngắn tại TP. HCM. Short-form cho thương hiệu, review & KOC sản phẩm.">
+<meta property="og:title" content="DN Production — Đi đến cùng từng khung hình">
+<meta property="og:description" content="Studio video ngắn cho thương hiệu và agency tại TP. Hồ Chí Minh.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23000'/%3E%3Cpath d='M14 22h20c17 0 28 12 28 28s-11 28-28 28H14z M48 78V22l32 56V22' fill='none' stroke='%23e3c27a' stroke-width='8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: Apple keynote calm — huge short headlines, one idea per screen, nothing extra.
+   IDEA: a product launch page where the "product" is DN's craft; gold light sweeps across like stage lighting.
+   PICTURE: a glowing gold DN monogram floating on black, lit from behind, with a light sweep.
+   COLOUR and TYPE: pure black, #f5f5f7 text, #86868b secondary, champagne-gold gradient for light; SF/Inter.
+   LAYOUT: centered hero bands, bento tiles with 28px radius, glass nav, generous air. */
+:root{color-scheme:dark;--bg:#000;--tile:#0f0f10;--tile2:#161617;--line:#232325;--ink:#f5f5f7;--mute:#86868b;--g1:#fff1c9;--g2:#e3c27a;--g3:#b08a43;--gold:linear-gradient(100deg,#fff4d6 0%,#e9c97f 35%,#b98d3f 65%,#f3dca0 100%)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:56px;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;letter-spacing:-.01em;overflow-x:clip}
+a{color:inherit}
+html[data-lang=vi] [lang=en],html[data-lang=en] [lang=vi]{display:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(4vw,18px)}
+h1,h2,h3{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",Inter,system-ui,sans-serif;font-weight:700;letter-spacing:-.03em;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(36px,5.6vw,64px)}
+h3{font-size:24px;letter-spacing:-.02em}
+.gt{background:var(--gold);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mute);font-size:clamp(19px,2vw,24px);line-height:1.35;font-weight:500;max-width:34ch;margin:18px auto 0;text-wrap:balance}
+.center{text-align:center}
+section{padding:clamp(80px,11vw,150px) 0}
+/* nav */
+nav{position:sticky;top:0;z-index:30;background:rgba(0,0,0,.72);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(255,255,255,.08)}
+nav .wrap{display:flex;align-items:center;gap:28px;height:52px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;font-weight:600;font-size:15px;letter-spacing:0}
+.brand svg{width:24px;height:24px}
+.links{display:flex;gap:28px;margin:0 auto}
+.links a{text-decoration:none;color:#d2d2d7;font-size:13px;padding:14px 0}
+.links a:hover{color:#fff}
+.lang{display:flex;gap:2px;background:#1d1d1f;border-radius:99px;padding:3px}
+.lang button{background:none;border:0;color:var(--mute);font:600 12px/1 inherit;border-radius:99px;padding:0 12px;height:30px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#3a3a3c;color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 24px;border-radius:99px;font:500 17px/1 inherit;text-decoration:none;cursor:pointer;border:0;transition:transform .2s,filter .2s}
+.btn.solid{background:var(--gold);color:#1a1307;background-size:150% 100%}
+.btn.solid:hover{filter:brightness(1.08)}
+.btn.link{background:none;color:var(--g2);padding:0 8px}
+.btn.link::after{content:"›";font-size:22px;line-height:0;transform:translateY(-1px)}
+:focus-visible{outline:2px solid var(--g2);outline-offset:3px;border-radius:8px}
+/* hero */
+.hero{padding:clamp(70px,10vw,120px) 0 0;text-align:center;position:relative;overflow:hidden}
+.eyebrow{color:var(--g2);font-weight:600;font-size:clamp(17px,1.8vw,21px);margin:0 0 10px}
+.hero h1{font-size:clamp(48px,9vw,112px);letter-spacing:-.045em}
+.hero .cta{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-top:34px;align-items:center}
+.stage{position:relative;height:clamp(320px,52vw,600px);margin-top:clamp(30px,5vw,60px)}
+.stage svg{position:absolute;left:50%;top:0;height:100%;transform:translateX(-50%);overflow:visible}
+.sweep{animation:sweep 6s ease-in-out infinite}
+@keyframes sweep{0%{transform:translateX(-420px)}55%,100%{transform:translateX(420px)}}
+/* reveal */
+.rv{opacity:0;transform:translateY(40px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.sweep{animation:none}.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+/* marquee of clients */
+.clients{display:flex;flex-wrap:wrap;justify-content:center;gap:18px 46px;margin-top:44px;max-width:900px;margin-inline:auto}
+.clients span{font-size:clamp(20px,2.4vw,28px);font-weight:600;color:#6e6e73;letter-spacing:-.02em;white-space:nowrap;transition:color .3s}
+.clients span:hover{color:var(--g1)}
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:56px}
+.tile{background:var(--tile);border-radius:28px;padding:clamp(26px,3vw,40px);position:relative;overflow:hidden}
+.tile.s2{grid-column:span 2}
+.tile .big{display:block;font-size:clamp(52px,7vw,88px);font-weight:700;letter-spacing:-.05em;line-height:1;white-space:nowrap}
+.tile p{color:var(--mute);margin:12px 0 0;font-size:17px}
+.tile .glow{position:absolute;inset:auto -20% -60% auto;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(227,194,122,.28),transparent 65%);pointer-events:none}
+/* work */
+.filters{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:36px}
+.filters button{background:#1d1d1f;border:0;color:#d2d2d7;border-radius:99px;padding:0 18px;min-height:40px;font:500 14px inherit;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:#000}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.card{all:unset;box-sizing:border-box;cursor:pointer;position:relative;display:flex;flex-direction:column;justify-content:flex-end;border-radius:24px;overflow:hidden;aspect-ratio:4/5;padding:24px;background:var(--tile2);isolation:isolate;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.card:hover{transform:scale(1.02)}
+.card:focus-visible{outline:2px solid var(--g2);outline-offset:3px}
+.card .bg{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center;transition:transform .8s}
+.card:hover .bg{transform:scale(1.06)}
+.card .sh{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.85))}
+.card .pl{position:absolute;top:18px;right:18px;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.14);backdrop-filter:blur(12px);display:grid;place-items:center}
+.card small{color:var(--g2);font-weight:600;font-size:14px}
+.card h3{font-size:clamp(22px,2.2vw,28px);margin-top:4px;color:#fff}
+.card p{margin:4px 0 0;color:#a1a1a6;font-size:14px}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:56px}
+.svc .tile{padding:clamp(30px,4vw,52px);min-height:520px;display:flex;flex-direction:column}
+.svc h3{font-size:clamp(28px,3.2vw,40px)}
+.svc .tile>p{font-size:19px;color:#a1a1a6;margin-top:14px}
+.svc ul{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px}
+.svc li{display:flex;gap:12px;color:#d2d2d7}
+.svc li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--gold)}
+.svc .for{margin-top:auto;padding-top:28px;color:var(--mute);font-size:15px}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:56px;counter-reset:s}
+.step{background:var(--tile);border-radius:24px;padding:26px 22px;counter-increment:s}
+.step::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#1d1d1f;color:var(--g2);font-weight:700;margin-bottom:22px}
+.step:last-child::before{background:var(--gold);color:#1a1307}
+.step h3{font-size:20px}
+.step p{color:var(--mute);font-size:15px;margin:8px 0 0}
+/* brief */
+.brief{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,64px);align-items:start;margin-top:56px;text-align:left}
+.contact{display:grid;gap:12px}
+.contact a{display:block;text-decoration:none;background:var(--tile);border-radius:20px;padding:20px 22px;transition:background .2s}
+.contact a:hover{background:var(--tile2)}
+.contact small{color:var(--mute);font-size:13px;display:block}
+.contact strong{font-size:19px;font-weight:600;overflow-wrap:anywhere}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;background:var(--tile);border-radius:28px;padding:clamp(22px,3vw,36px)}
+.f{display:grid;gap:6px}
+.f.full{grid-column:1/-1}
+label,.legend{font-size:14px;color:#d2d2d7;font-weight:500}
+input,select,textarea{width:100%;background:#1d1d1f;border:1px solid transparent;color:var(--ink);border-radius:12px;padding:12px 14px;font:16px inherit;min-height:48px;transition:border-color .2s}
+textarea{min-height:120px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--g2);outline:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:inline-flex;align-items:center;gap:8px;background:#1d1d1f;border:1px solid transparent;border-radius:99px;padding:0 16px;min-height:44px;cursor:pointer;color:#d2d2d7}
+.chips input{width:auto;min-height:0;accent-color:#e3c27a}
+.chips label:has(input:checked){border-color:var(--g2);color:var(--g1)}
+.err{color:#ff9f6e;font-size:14px;margin:0}
+.result{grid-column:1/-1;background:#1d1d1f;border-radius:20px;padding:22px}
+.result pre{white-space:pre-wrap;font:14px/1.6 inherit;color:#d2d2d7;margin:12px 0 16px;max-height:260px;overflow:auto}
+.result .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.note{color:var(--mute);font-size:13px;margin:12px 0 0}
+/* modal */
+dialog{border:0;padding:0;background:transparent;max-width:min(92vw,1000px);width:100%;color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.82);backdrop-filter:blur(10px)}
+.player{position:relative;aspect-ratio:16/9;background:#111;border-radius:20px;overflow:hidden}
+.player.v{aspect-ratio:9/16;max-height:80vh;margin:0 auto;width:auto}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.dbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 4px;flex-wrap:wrap}
+.x{background:#1d1d1f;color:#fff;border:0;border-radius:99px;min-height:40px;padding:0 18px;font:500 15px inherit;cursor:pointer}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--mute);font-size:12px}
+footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.bento{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.links{display:none}.lang{margin-left:auto}.svc,.brief{grid-template-columns:minmax(0,1fr)}.svc .tile{min-height:0}form{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.grid,.steps{grid-template-columns:minmax(0,1fr)}.bento{grid-template-columns:minmax(0,1fr)}.tile.s2{grid-column:auto}.card{aspect-ratio:4/4.4}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff4d6"/><stop offset=".45" stop-color="#e3c27a"/><stop offset="1" stop-color="#9c7533"/></linearGradient>
+    <symbol id="mark" viewBox="0 0 100 100">
+      <path d="M14 18h22c19 0 32 13 32 32s-13 32-32 32H14z" fill="none" stroke="url(#g)" stroke-width="9"/>
+      <path d="M50 82V18l36 64V18" fill="none" stroke="url(#g)" stroke-width="9" stroke-linejoin="bevel"/>
+    </symbol>
+  </defs>
+</svg>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="DN Production"><svg><use href="#mark"/></svg>DN Production</a>
+    <div class="links">
+      <a href="#work"><span lang="vi">Dự án</span><span lang="en">Work</span></a>
+      <a href="#services"><span lang="vi">Dịch vụ</span><span lang="en">Services</span></a>
+      <a href="#process"><span lang="vi">Quy trình</span><span lang="en">Process</span></a>
+      <a href="#brief"><span lang="vi">Liên hệ</span><span lang="en">Contact</span></a>
+    </div>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-l="vi" aria-pressed="true">VI</button>
+      <button type="button" data-l="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">DN Production</p>
+    <h1 class="gt"><span lang="vi">Đi đến cùng.</span><span lang="en">All the way.</span></h1>
+    <p class="sub"><span lang="vi">Video ngắn cho thương hiệu — từ ý tưởng đến khung hình cuối cùng.</span><span lang="en">Short-form video for brands — from idea to the very last frame.</span></p>
+    <div class="cta">
+      <a class="btn solid" href="#brief"><span lang="vi">Gửi brief dự án</span><span lang="en">Send a brief</span></a>
+      <a class="btn link" href="#work"><span lang="vi">Xem dự án</span><span lang="en">See the work</span></a>
+    </div>
+  </div>
+  <div class="stage" aria-hidden="true">
+    <svg viewBox="0 0 900 600">
+      <defs>
+        <radialGradient id="halo" cx=".5" cy=".55" r=".5"><stop offset="0" stop-color="#e3c27a" stop-opacity=".55"/><stop offset=".35" stop-color="#b08a43" stop-opacity=".18"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+        <linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff7e0" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+        <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3c27a" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>
+        <mask id="m"><use href="#mark" x="270" y="70" width="360" height="360" style="filter:none"/></mask>
+      </defs>
+      <ellipse cx="450" cy="300" rx="430" ry="300" fill="url(#halo)"/>
+      <use href="#mark" x="282" y="86" width="360" height="360" opacity=".45" style="filter:blur(14px)"/>
+      <use href="#mark" x="270" y="70" width="360" height="360"/>
+      <g mask="url(#m)"><rect class="sweep" x="380" y="40" width="140" height="420" fill="url(#beam)" transform="skewX(-18)" opacity=".75"/></g>
+      <!-- reflection -->
+      <g transform="translate(0 860) scale(1 -1)" opacity=".18"><use href="#mark" x="270" y="300" width="360" height="360"/></g>
+      <rect x="120" y="440" width="660" height="160" fill="url(#floor)" opacity=".5"/>
+      <rect x="0" y="440" width="900" height="160" fill="url(#fade)"/>
+      <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000"/></linearGradient>
+    </svg>
+  </div>
+</header>
+
+<section aria-labelledby="t-cl" class="center">
+  <div class="wrap">
+    <h2 id="t-cl" class="rv"><span lang="vi">Được tin chọn bởi<br>những thương hiệu lớn.</span><span lang="en">Trusted by<br>brands you know.</span></h2>
+    <div class="clients rv" id="clients"></div>
+    <div class="bento">
+      <div class="tile s2 rv"><span class="big gt">1 → 7</span><p><span lang="vi">Một buổi quay ra bảy video. Tối ưu ngân sách, giữ nhịp đăng đều.</span><span lang="en">One shoot day, seven videos. Budget stretched, cadence kept.</span></p><span class="glow"></span></div>
+      <div class="tile rv"><span class="big">3</span><p><span lang="vi">kênh TikTok DN trực tiếp vận hành</span><span lang="en">TikTok channels DN runs in-house</span></p></div>
+      <div class="tile rv"><span class="big">28</span><p><span lang="vi">video mỗi tháng cho một kênh</span><span lang="en">videos a month for one channel</span></p></div>
+      <div class="tile rv"><span class="big">345K</span><p><span lang="vi">view một video DN sản xuất</span><span lang="en">views on a single DN video</span></p></div>
+      <div class="tile s2 rv"><span class="big gt">586K+</span><p><span lang="vi">lượt thích trên kênh @migideeii — nội dung do DN làm từ đầu đến cuối.</span><span lang="en">likes on @migideeii — content DN makes end to end.</span></p><span class="glow"></span></div>
+      <div class="tile rv"><span class="big">3</span><p><span lang="vi">nền tảng: TikTok · Reels · Shorts</span><span lang="en">platforms: TikTok · Reels · Shorts</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="work" aria-labelledby="t-work" class="center" style="background:#050505">
+  <div class="wrap">
+    <h2 id="t-work" class="rv"><span lang="vi">Dự án tiêu biểu.</span><span lang="en">Selected work.</span></h2>
+    <p class="sub rv"><span lang="vi">Video social, phim thương hiệu và sự kiện doanh nghiệp. 2024 — 2026.</span><span lang="en">Social video, brand films and corporate events. 2024 — 2026.</span></p>
+    <div class="filters" role="group" aria-label="Filter">
+      <button type="button" data-f="all" aria-pressed="true"><span lang="vi">Tất cả</span><span lang="en">All</span></button>
+      <button type="button" data-f="social" aria-pressed="false">Social</button>
+      <button type="button" data-f="film" aria-pressed="false">Brand film</button>
+      <button type="button" data-f="event" aria-pressed="false"><span lang="vi">Sự kiện</span><span lang="en">Event</span></button>
+      <button type="button" data-f="review" aria-pressed="false">Review · KOC</button>
+    </div>
+    <div class="grid" id="grid" style="text-align:left"></div>
+  </div>
+</section>
+
+<section id="services" aria-labelledby="t-svc" class="center">
+  <div class="wrap">
+    <h2 id="t-svc" class="rv"><span lang="vi">Hai việc.<br><span class="gt">Làm đến cùng.</span></span><span lang="en">Two things.<br><span class="gt">Done all the way.</span></span></h2>
+    <div class="svc" style="text-align:left">
+      <article class="tile rv">
+        <small class="gt" style="font-weight:600">Short-form</small>
+        <h3><span lang="vi">Video ngắn cho thương hiệu.</span><span lang="en">Short-form for brands.</span></h3>
+        <p><span lang="vi">Series TikTok, Reels, Shorts theo chiến dịch hoặc theo tháng.</span><span lang="en">TikTok, Reels and Shorts series — per campaign or monthly.</span></p>
+        <ul>
+          <li><span lang="vi">Ý tưởng, hook và kịch bản theo brief</span><span lang="en">Ideas, hooks and scripts from your brief</span></li>
+          <li><span lang="vi">Ekip và thiết bị quay tận nơi</span><span lang="en">Crew and gear on location</span></li>
+          <li><span lang="vi">Chữ, motion, âm thanh, phụ đề theo guideline brand</span><span lang="en">Type, motion, sound and captions to your guideline</span></li>
+          <li><span lang="vi">Xuất đủ tỉ lệ 9:16 · 1:1 · 16:9</span><span lang="en">Delivered in 9:16 · 1:1 · 16:9</span></li>
+        </ul>
+        <p class="for"><span lang="vi">Dành cho brand ra mắt sản phẩm, chiến dịch mùa vụ, agency cần đội sản xuất.</span><span lang="en">For launches, seasonal campaigns and agencies that need a production team.</span></p>
+        <span class="glow"></span>
+      </article>
+      <article class="tile rv">
+        <small class="gt" style="font-weight:600">Review · KOC</small>
+        <h3><span lang="vi">Review sản phẩm, bởi người làm nghề.</span><span lang="en">Reviews by a working creator.</span></h3>
+        <p><span lang="vi">Đã hợp tác cùng Nikon, Panasonic, ASUS ProArt, GoChek.</span><span lang="en">Partnered with Nikon, Panasonic, ASUS ProArt and GoChek.</span></p>
+        <ul>
+          <li><span lang="vi">Đăng trên @dienhoido — TikTok, YouTube, Facebook</span><span lang="en">Published on @dienhoido — TikTok, YouTube, Facebook</span></li>
+          <li><span lang="vi">Kịch bản bám key message, duyệt trước khi quay</span><span lang="en">Script built on your key messages, approved first</span></li>
+          <li><span lang="vi">Bản cắt tập trung bán hàng</span><span lang="en">A sales-focused cut for commerce</span></li>
+          <li><span lang="vi">Quyền sử dụng nội dung rõ ràng</span><span lang="en">Clear content usage rights</span></li>
+        </ul>
+        <p class="for"><span lang="vi">Dành cho máy quay, phụ kiện, công nghệ, phần mềm sáng tạo.</span><span lang="en">For cameras, accessories, tech and creative software.</span></p>
+        <span class="glow"></span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="process" aria-labelledby="t-proc" class="center" style="background:#050505">
+  <div class="wrap">
+    <h2 id="t-proc" class="rv"><span lang="vi">Từ brief<br>đến khung hình cuối.</span><span lang="en">From brief<br>to final frame.</span></h2>
+    <div class="steps" style="text-align:left">
+      <div class="step rv"><h3><span lang="vi">Nhận brief</span><span lang="en">Brief</span></h3><p><span lang="vi">Sản phẩm, khách hàng, mục tiêu, guideline.</span><span lang="en">Product, audience, goals, guidelines.</span></p></div>
+      <div class="step rv"><h3><span lang="vi">Kịch bản</span><span lang="en">Script</span></h3><p><span lang="vi">Ý tưởng, hook, shot list để bạn duyệt.</span><span lang="en">Ideas, hooks, shot list for approval.</span></p></div>
+      <div class="step rv"><h3><span lang="vi">Quay</span><span lang="en">Shoot</span></h3><p><span lang="vi">Một buổi quay, nhiều video.</span><span lang="en">One shoot day, many videos.</span></p></div>
+      <div class="step rv"><h3><span lang="vi">Dựng &amp; duyệt</span><span lang="en">Edit &amp; review</span></h3><p><span lang="vi">Motion, âm thanh. Bạn duyệt trước khi chốt.</span><span lang="en">Motion, sound. You approve before lock.</span></p></div>
+      <div class="step rv"><h3><span lang="vi">Bàn giao</span><span lang="en">Delivery</span></h3><p><span lang="vi">Đủ tỉ lệ, kèm caption gợi ý.</span><span lang="en">Every ratio, with captions.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="brief" aria-labelledby="t-brief" class="center" style="background:radial-gradient(50% 40% at 50% 0%,rgba(227,194,122,.14),transparent 70%),#000">
+  <div class="wrap">
+    <h2 id="t-brief" class="rv"><span lang="vi">Bắt đầu dự án<br><span class="gt">cùng DN.</span></span><span lang="en">Start a project<br><span class="gt">with DN.</span></span></h2>
+    <p class="sub rv"><span lang="vi">Điền brief hai phút. DN phản hồi kèm hướng triển khai và báo giá.</span><span lang="en">A two-minute brief. We reply with an approach and a quote.</span></p>
+    <div class="brief">
+      <div class="contact">
+        <a href="mailto:diennguyen@dn-production.com"><small>Email</small><strong>diennguyen@dn-production.com</strong></a>
+        <a href="https://zalo.me/0938137448" target="_blank" rel="noopener"><small>Zalo · Hotline</small><strong>0938 137 448</strong></a>
+        <a href="https://www.tiktok.com/@dienhoido" target="_blank" rel="noopener"><small>TikTok · YouTube · Facebook</small><strong>@dienhoido</strong></a>
+      </div>
+      <form id="form" novalidate>
+        <div class="f"><label for="b-co"><span lang="vi">Thương hiệu / công ty *</span><span lang="en">Brand / company *</span></label><input id="b-co" autocomplete="organization"></div>
+        <div class="f"><label for="b-name"><span lang="vi">Người liên hệ *</span><span lang="en">Contact person *</span></label><input id="b-name" autocomplete="name"></div>
+        <div class="f"><label for="b-mail">Email *</label><input id="b-mail" type="email" autocomplete="email"></div>
+        <div class="f"><label for="b-phone"><span lang="vi">Điện thoại / Zalo</span><span lang="en">Phone / Zalo</span></label><input id="b-phone" type="tel" autocomplete="tel"></div>
+        <div class="f full"><span class="legend"><span lang="vi">Bạn cần loại video nào? *</span><span lang="en">What do you need? *</span></span>
+          <div class="chips" id="b-type">
+            <label><input type="checkbox" value="Short-form brand"><span lang="vi">Short-form cho brand</span><span lang="en">Brand short-form</span></label>
+            <label><input type="checkbox" value="Review / KOC">Review · KOC</label>
+            <label><input type="checkbox" value="Brand film / Event"><span lang="vi">Phim thương hiệu · sự kiện</span><span lang="en">Brand film · event</span></label>
+            <label><input type="checkbox" value="Other"><span lang="vi">Khác</span><span lang="en">Other</span></label>
+          </div>
+        </div>
+        <div class="f"><label for="b-qty"><span lang="vi">Số lượng video</span><span lang="en">Number of videos</span></label><select id="b-qty"><option>1–3</option><option>4–10</option><option>11–30</option><option>30+</option></select></div>
+        <div class="f"><label for="b-budget"><span lang="vi">Ngân sách dự kiến</span><span lang="en">Estimated budget</span></label><select id="b-budget"><option value="?">—</option><option>&lt; 20.000.000đ</option><option>20–50.000.000đ</option><option>50–100.000.000đ</option><option>&gt; 100.000.000đ</option></select></div>
+        <div class="f"><label for="b-date"><span lang="vi">Ngày cần bàn giao</span><span lang="en">Delivery date</span></label><input id="b-date" type="date"></div>
+        <div class="f"><label for="b-src"><span lang="vi">Bạn biết DN qua đâu?</span><span lang="en">How did you find us?</span></label><select id="b-src"><option>TikTok / YouTube</option><option>Facebook</option><option>Giới thiệu · Referral</option><option>Agency</option><option>Google</option></select></div>
+        <div class="f full"><label for="b-ref"><span lang="vi">Link sản phẩm / video tham khảo</span><span lang="en">Product link / reference videos</span></label><input id="b-ref" type="url" placeholder="https://"></div>
+        <div class="f full"><label for="b-msg"><span lang="vi">Mô tả ngắn: sản phẩm, mục tiêu, key message *</span><span lang="en">Short description: product, goal, key message *</span></label><textarea id="b-msg"></textarea></div>
+        <p class="err f full" id="err" role="alert"></p>
+        <div class="f full"><button class="btn solid" type="submit"><span lang="vi">Tạo brief</span><span lang="en">Create brief</span></button></div>
+        <div class="result" id="result" hidden>
+          <strong class="gt"><span lang="vi">Brief đã sẵn sàng. Chọn cách gửi:</span><span lang="en">Your brief is ready. Choose how to send it:</span></strong>
+          <pre id="out"></pre>
+          <div class="row">
+            <a class="btn solid" id="send-mail" href="#"><span lang="vi">Gửi qua email</span><span lang="en">Send by email</span></a>
+            <button class="btn link" type="button" id="send-zalo"><span lang="vi">Chép &amp; mở Zalo</span><span lang="en">Copy &amp; open Zalo</span></button>
+          </div>
+          <p class="note" id="note"><span lang="vi">Nếu ứng dụng email không mở, hãy chép nội dung trên gửi tới diennguyen@dn-production.com hoặc Zalo 0938 137 448.</span><span lang="en">If your mail app doesn't open, copy the text above to diennguyen@dn-production.com or Zalo 0938 137 448.</span></p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><svg><use href="#mark"/></svg>DN Production</a>
+    <span>© 2026 DN Production · <span lang="vi">TP. Hồ Chí Minh</span><span lang="en">Ho Chi Minh City</span> · Founder Nguyễn Kim Phú Điền · 0938 137 448</span>
+  </div>
+</footer>
+
+<dialog id="dlg" aria-label="Video">
+  <div class="player" id="player"></div>
+  <div class="dbar"><strong id="dt"></strong><span><a class="btn link" id="dopen" href="#" target="_blank" rel="noopener"><span lang="vi">Mở trên Drive</span><span lang="en">Open in Drive</span></a> <button class="x" type="button" id="dclose"><span lang="vi">Đóng</span><span lang="en">Close</span></button></span></div>
+</dialog>
+
+<script>
+{
+const D='https://drive.google.com/file/d/';
+const clients=['Dove','IKEA','TTC Education','F.Studio by FPT','Tomax','Deli Rice','Hapacol','Tacofin','Nikon','Panasonic','ASUS ProArt','GoChek'];
+const work=[
+ {b:'Dove',t:{vi:'Dove ft Thơm',en:'Dove ft Thơm'},k:'social',y:'Social video · 2026',id:'1Z8F-8it5vpgBPxyt1PjhcnqPhsla-TLY',h:28,v:1},
+ {b:'IKEA',t:{vi:'Scale up in Vietnam',en:'Scale up in Vietnam'},k:'event',y:'Corporate event · 2024',id:'1h20K8O8ta-1HhG4HeGyteo2jxedOLMd1',h:210},
+ {b:'Dove',t:{vi:'Dove Derma',en:'Dove Derma'},k:'social',y:'Product video · 2026',id:'1BOC9o1xbLT4A_Tt-tUySikAuE6FKPD4Z',h:205,v:1},
+ {b:'TOMAX Holding',t:{vi:'About Us',en:'About Us'},k:'film',y:'Brand film · 2025',id:'1WQoz2SfpXBjGHxap3f5mgubeiziOJe65',h:40,v:1},
+ {b:'TOMAX',t:{vi:'Allfram App',en:'Allfram App'},k:'film',y:'Product film · 2025',id:'1K9hNCA-DSmg2knErYdfaWroL70brfB2s',h:15},
+ {b:'IKEA',t:{vi:'Culture Day',en:'Culture Day'},k:'event',y:'Internal event · 2025',id:'1Eg7t2XHIOthgDOtKwIUdnloObr0M_AFn',h:195},
+ {b:'TOMAX',t:{vi:'Sinh nhật 1 tuổi',en:'1st anniversary'},k:'event',y:'Event · 2025',id:'1iAc1gphrvVEiaixZlooKnfO4c-mZ4Ofk',h:35},
+ {b:'Điền Hơi Đô',t:{vi:'Review Nikon · Panasonic · GoChek',en:'Nikon · Panasonic · GoChek reviews'},k:'review',y:'TikTok · YouTube',url:'https://www.tiktok.com/@dienhoido',h:42}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+let lang='vi',cur='all';
+try{lang=localStorage.getItem('dn-lang')||'vi'}catch(e){}
+$('clients').innerHTML=clients.map(c=>'<span>'+esc(c)+'</span>').join('');
+const tri='<svg width="14" height="14" viewBox="0 0 16 16"><path d="M4 2l10 6-10 6z" fill="#fff"/></svg>';
+function draw(){
+ $('grid').innerHTML=work.map((w,i)=>({w,i})).filter(o=>cur==='all'||o.w.k===cur).map(({w,i})=>'<button class="card" type="button" data-i="'+i+'">'+
+  '<span class="bg" style="background-image:'+(w.id?"url('https://drive.google.com/thumbnail?id="+esc(w.id)+"&sz=w900'),":'')+'radial-gradient(120% 90% at 70% 10%,hsl('+w.h+' 40% 26%),#0b0b0c 70%)"></span>'+
+  '<span class="sh"></span><span class="pl">'+tri+'</span>'+
+  '<small>'+esc(w.b)+'</small><h3>'+esc(w.t[lang])+'</h3><p>'+esc(w.y)+'</p></button>').join('');
+}
+$('grid').addEventListener('click',e=>{
+ const c=e.target.closest('.card');if(!c)return;const w=work[+c.dataset.i];
+ if(w.url){const a=document.createElement('a');a.href=w.url;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();return}
+ $('player').className='player'+(w.v?' v':'');
+ $('player').innerHTML='<iframe src="'+D+esc(w.id)+'/preview" allow="autoplay; fullscreen" allowfullscreen title="'+esc(w.b)+'"></iframe>';
+ $('dt').textContent=w.b+' — '+w.t[lang];$('dopen').href=D+w.id+'/view';
+ try{$('dlg').showModal()}catch(err){window.location.href=D+w.id+'/view'}
+});
+const closeD=()=>{$('dlg').close();$('player').innerHTML=''};
+$('dclose').addEventListener('click',closeD);
+$('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))closeD()});
+$('dlg').addEventListener('close',()=>{$('player').innerHTML=''});
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{cur=b.dataset.f;document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()}));
+function setLang(l){lang=l;document.documentElement.dataset.lang=l;document.documentElement.lang=l;document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));try{localStorage.setItem('dn-lang',l)}catch(e){}draw()}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+setLang(lang);
+// scroll reveal
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12}):null;
+document.querySelectorAll('.rv').forEach(el=>io?io.observe(el):el.classList.add('in'));
+setTimeout(()=>document.querySelectorAll('.rv').forEach(el=>el.classList.add('in')),4000);
+// brief
+const T={vi:{need:'Vui lòng điền thương hiệu, người liên hệ, email hợp lệ, loại video và mô tả.',copied:'Đã chép brief. Dán vào khung chat Zalo vừa mở.',nocopy:'Không chép tự động được — hãy bôi đen nội dung brief và chép thủ công.'},en:{need:'Please fill in brand, contact, a valid email, video type and description.',copied:'Brief copied. Paste it into the Zalo chat that just opened.',nocopy:"Couldn't copy automatically — select the brief and copy it manually."}};
+let text='';
+$('form').addEventListener('submit',e=>{
+ e.preventDefault();
+ const types=[...document.querySelectorAll('#b-type input:checked')].map(i=>i.value);
+ const mail=$('b-mail').value.trim();
+ const ok=$('b-co').value.trim()&&$('b-name').value.trim()&&(mail.split('@').length===2&&mail.split('@')[1].includes('.')&&!mail.includes(' '))&&types.length&&$('b-msg').value.trim();
+ if(!ok){$('err').textContent=T[lang].need;$('result').hidden=true;return}
+ $('err').textContent='';const b=$('b-budget').value;
+ text=['BRIEF DỰ ÁN — DN PRODUCTION','Thương hiệu: '+$('b-co').value.trim(),'Liên hệ: '+$('b-name').value.trim()+' · '+mail+($('b-phone').value?' · '+$('b-phone').value.trim():''),'Loại video: '+types.join(', '),'Số lượng: '+$('b-qty').value,'Ngân sách: '+(b==='?'?'chưa xác định':b),'Bàn giao: '+($('b-date').value||'linh hoạt'),'Nguồn: '+$('b-src').value,'Tham khảo: '+($('b-ref').value||'—'),'','Mô tả:',$('b-msg').value.trim()].join(String.fromCharCode(10));
+ $('out').textContent=text;
+ $('send-mail').href='mailto:diennguyen@dn-production.com?subject='+encodeURIComponent('Brief dự án — '+$('b-co').value.trim())+'&body='+encodeURIComponent(text);
+ $('result').hidden=false;$('result').scrollIntoView({behavior:'smooth',block:'nearest'});
+ try{localStorage.removeItem('dn-draft')}catch(e){}
+});
+$('send-zalo').addEventListener('click',async()=>{
+ try{await navigator.clipboard.writeText(text);$('note').textContent=T[lang].copied}catch(e){$('note').textContent=T[lang].nocopy}
+ const a=document.createElement('a');a.href='https://zalo.me/0938137448';a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+});
+const fields=['b-co','b-name','b-mail','b-phone','b-msg','b-ref'];
+try{const d=JSON.parse(localStorage.getItem('dn-draft')||'{}');fields.forEach(f=>{if(d[f])$(f).value=d[f]})}catch(e){}
+$('form').addEventListener('input',()=>{try{const d={};fields.forEach(f=>d[f]=$(f).value);localStorage.setItem('dn-draft',JSON.stringify(d))}catch(e){}});
+}
+</script>
+</body>
+</html>
