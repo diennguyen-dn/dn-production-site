@@ -3,16 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DN Production</title>
-<meta name="description" content="DN Production — studio video ngắn tại TP. HCM. Short-form cho thương hiệu, review & KOC sản phẩm.">
-<meta property="og:title" content="DN Production — Đi đến cùng từng khung hình">
+<title>DN Production – Quay video TikTok cho thương hiệu | Production video ngắn TP.HCM</title>
+<meta name="description" content="Studio sản xuất video ngắn tại TP.HCM: quay video TikTok, Reels, Shorts cho thương hiệu và agency, review KOC sản phẩm. Trọn gói từ kịch bản, quay đến hậu kỳ.">
+<link rel="canonical" href="https://dn-production.com/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://dn-production.com/">
+<meta property="og:site_name" content="DN Production"><meta property="og:locale" content="vi_VN"><meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="DN Production — Đi đến cùng, trong từng khung hình">
 <meta property="og:description" content="Studio video ngắn cho thương hiệu và agency tại TP. Hồ Chí Minh.">
+<meta property="og:image" content="https://dn-production.com/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DN Production – studio video ngắn cho thương hiệu, TP.HCM">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","@id":"https://dn-production.com/#org","name":"DN Production","url":"https://dn-production.com","email":"diennguyen@dn-production.com","telephone":"+84938137448","founder":{"@type":"Person","name":"Nguyễn Kim Phú Điền"},"address":{"@type":"PostalAddress","addressLocality":"Ho Chi Minh City","addressCountry":"VN"},"areaServed":"Ho Chi Minh City","sameAs":["https://www.tiktok.com/@dienhoido"]}</script>
 <meta name="theme-color" content="#000000">
 <meta name="robots" content="noindex">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23000'/%3E%3Cpath d='M14 22h20c17 0 28 12 28 28s-11 28-28 28H14z M48 78V22l32 56V22' fill='none' stroke='%23e3c27a' stroke-width='8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="dns-prefetch" href="https://drive.google.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
 <style>
 /* VOICE: a production studio's title sequence — huge quiet capitals, one idea per screen.
    IDEA: the DN mark is made of gold dust; scrolling is the camera flying through it.
@@ -29,6 +39,7 @@ html[data-lang=vi] [lang=en],html[data-lang=en] [lang=vi]{display:none}
 .U{text-transform:uppercase;letter-spacing:-.02em}
 i,em{font-style:italic}
 .gold{color:var(--gold)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 h1,h2,h3{font-weight:400;margin:0;line-height:1.08;letter-spacing:-.03em;text-transform:uppercase}
 h2{font-size:clamp(38px,6.4vw,96px)}
 .band{position:relative;padding:clamp(90px,13vw,190px) var(--pad)}
@@ -74,18 +85,18 @@ header.top{position:fixed;left:0;right:0;top:0;z-index:30;display:flex;align-ite
 .menu nav a{display:block;font-size:clamp(34px,4.4vw,46px);line-height:1.12;text-transform:uppercase;letter-spacing:-.03em;text-decoration:none;font-weight:400;padding:2px 0;transition:color .25s,transform .35s}
 .menu nav a:hover{color:#9c7533;transform:translateX(8px)}
 .menu .lang{display:flex;gap:4px;background:#ddd5c5;border-radius:99px;padding:4px;width:max-content;margin-top:20px}
-.menu .lang button{border:0;background:none;font:600 12px/1 var(--f);height:32px;padding:0 14px;border-radius:99px;cursor:pointer;color:#16120a}
+.menu .lang button{border:0;background:none;font:600 12px/1 var(--f);height:44px;padding:0 14px;border-radius:99px;cursor:pointer;color:#16120a}
 .menu .lang button[aria-pressed=true]{background:#16120a;color:#efe9dd}
 .menu .mfoot{margin-top:22px;padding-top:16px;border-top:1px solid rgba(22,18,10,.15);font-size:14px;display:grid;gap:2px}
-.menu .x{border:0;background:#16120a;color:#efe9dd;height:38px;padding:0 16px;border-radius:99px;font:500 12px/1 var(--f);text-transform:uppercase;cursor:pointer}
+.menu .x{border:0;background:#16120a;color:#efe9dd;height:44px;padding:0 16px;border-radius:99px;font:500 12px/1 var(--f);text-transform:uppercase;cursor:pointer}
 </style>
 <header class="top">
   <a class="logo" href="#top" aria-label="DN Production"><svg><use href="#mark"/></svg><span>DN Production</span></a>
   <button class="pill round" type="button" id="langq" aria-label="Language">VI</button>
-  <a class="pill talk" href="#brief"><span lang="vi">Liên hệ</span><span lang="en">Let's talk</span><span class="d"></span></a>
+  <a class="pill talk" href="#brief"><span lang="vi">Gửi brief</span><span lang="en">Send a brief</span><span class="d"></span></a>
   <button class="pill light" type="button" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu<span class="dd"><span class="d"></span><span class="d"></span></span></button>
 </header>
-<div class="menu" id="menu" role="dialog" aria-label="Menu">
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu">
   <div class="mtop"><span class="lbl" style="color:#6b655a">DN Production</span><button class="x" type="button" id="menuX"><span lang="vi">Đóng</span><span lang="en">Close</span></button></div>
   <nav>
     <a href="#top"><span lang="vi">Trang chủ</span><span lang="en">Home</span></a>
@@ -111,28 +122,28 @@ header.top{position:fixed;left:0;right:0;top:0;z-index:30;display:flex;align-ite
 .scrollhint{position:absolute;right:var(--pad);bottom:12px;font-size:clamp(12px,1.3vw,18px);text-transform:uppercase;letter-spacing:.01em}
 .intro{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(30px,6vh,64px);display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;font-size:clamp(28px,4.2vw,66px);line-height:1.1;text-transform:uppercase;letter-spacing:-.03em;font-weight:300;pointer-events:none}
 .intro .r{text-align:right}
-.intro .ln{display:block;overflow:hidden;padding:.04em 0}
+.intro .ln{display:block;overflow:hidden;padding:.32em 0 .06em;margin-top:-.28em}
 .intro .ln>span{display:block}
 html[data-lang=vi] .intro [lang=en],html[data-lang=en] .intro [lang=vi]{display:none}
-html:not(.mo) .intro{position:relative;left:0;right:0;bottom:auto;margin-top:40px}
+html:not(.mo) .intro{position:relative;left:0;right:0;bottom:auto;margin-top:clamp(96px,14vh,140px)}
 @media(max-width:600px){.intro{font-size:clamp(26px,8vw,40px)}.intro .r{text-align:left}}
 </style>
 <section class="hero" id="top" aria-label="DN Production">
   <div class="cross" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
-  <h1 class="word" id="word"><b>DN Production</b></h1>
+  <h1 class="word" id="word"><b aria-hidden="true">DN Production</b><span class="sr">DN Production – studio quay video ngắn TikTok cho thương hiệu tại TP.HCM</span></h1>
   <div class="scrollhint" id="hint"><span lang="vi">Cuộn để khám phá</span><span lang="en">Scroll to explore</span></div>
   <div class="intro" id="intro">
     <p style="margin:0"><span class="ln"><span lang="vi">Chúng tôi là</span><span lang="en">We are</span></span><span class="ln"><span>DN Production</span></span><span class="ln"><span lang="vi">Studio video ngắn</span><span lang="en">A short-form</span></span><span class="ln"><span class="gold"><i lang="vi">cho thương hiệu</i><i lang="en">video studio</i></span></span></p>
-    <p style="margin:0" class="r"><span class="ln"><span class="gold"><i lang="vi">Đi đến cùng</i><i lang="en">All the way,</i></span></span><span class="ln"><span class="gold"><i lang="vi">từng khung hình</i><i lang="en">every frame</i></span></span></p>
+    <p style="margin:0" class="r"><span class="ln"><span class="gold"><i lang="vi">Đi đến cùng —</i><i lang="en">All the way —</i></span></span><span class="ln"><span class="gold"><i lang="vi">trong từng khung hình</i><i lang="en">in every frame</i></span></span></p>
   </div>
 </section>
 
 <!-- ===== brands ===== -->
 <style>
-.rows{overflow:hidden;padding:0;margin:0 calc(-1*var(--pad))}
+.rows{overflow:hidden;padding:0;margin:0 calc(-1*var(--pad));line-height:1.02}
 .rows div{white-space:nowrap;font-size:clamp(56px,11vw,170px);line-height:1.02;text-transform:uppercase;letter-spacing:-.045em;font-weight:400;will-change:transform}
 .rows div:nth-child(2){color:transparent;-webkit-text-stroke:1px rgba(233,201,127,.75)}
-.rows div:nth-child(3){color:#5c5852}
+.rows div:nth-child(3){color:#6b675f}
 .rows em{font-style:italic;color:var(--gold)}
 .trust{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end;margin:clamp(50px,7vw,100px) 0 30px}
 .trust p{margin:0;max-width:30ch;font-size:clamp(20px,2vw,28px);line-height:1.25;text-transform:uppercase;letter-spacing:-.02em;font-weight:300}
@@ -142,16 +153,112 @@ html:not(.mo) .intro{position:relative;left:0;right:0;bottom:auto;margin-top:40p
 @media(max-width:700px){.wall{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <section class="band" aria-labelledby="t-br" style="padding-top:clamp(60px,8vw,110px)">
-  <h2 id="t-br" class="rows" aria-label="Brands we work with">
-    <div data-dir="-1"><span lang="vi">Thương hiệu · <em>đồng hành</em> · Thương hiệu · <em>đồng hành</em> ·&nbsp;</span><span lang="en">Brands · <em>we work with</em> · Brands · <em>we work with</em> ·&nbsp;</span></div>
-    <div data-dir="1"><span lang="vi">Dove · IKEA · Nikon · Panasonic · Tomax · Dove · IKEA · Nikon ·&nbsp;</span><span lang="en">Dove · IKEA · Nikon · Panasonic · Tomax · Dove · IKEA · Nikon ·&nbsp;</span></div>
+  <h2 id="t-br" class="sr"><span lang="vi">Thương hiệu đồng hành</span><span lang="en">Selected clients</span></h2>
+  <div class="rows" aria-hidden="true">
+    <div data-dir="-1"><span lang="vi">Thương hiệu · <em>đồng hành</em> · Thương hiệu · <em>đồng hành</em> ·&nbsp;</span><span lang="en">Selected · <em>clients</em> · Selected · <em>clients</em> ·&nbsp;</span></div>
+    <div data-dir="1">Dove · IKEA · Hapacol · Tacofin · Nikon · Panasonic · ASUS ProArt · TTC Education · F.Studio by FPT · Tomax · Deli Rice · GoChek ·&nbsp;</div>
     <div data-dir="-1"><span lang="vi">Đi đến cùng · Đi đến cùng · Đi đến cùng ·&nbsp;</span><span lang="en">All the way · All the way · All the way ·&nbsp;</span></div>
-  </h2>
+  </div>
   <div class="trust">
-    <p><span lang="vi">Được tin chọn bởi thương hiệu lớn, agency và doanh nghiệp đang lớn.</span><span lang="en">Trusted by global brands, agencies and fast-growing teams.</span></p>
+    <p><span lang="vi">Thương hiệu quốc tế, nhãn hàng Việt và agency đã chọn DN.</span><span lang="en">Global names, Vietnamese brands and agencies.</span></p>
     <span class="lbl" id="brandN"></span>
   </div>
-  <div class="wall" id="clients"></div>
+  <div class="wall" id="clients"><span>Dove</span><span>IKEA</span><span>TTC Education</span><span>F.Studio by FPT</span><span>Tomax</span><span>Deli Rice</span><span>Hapacol</span><span>Tacofin</span><span>Nikon</span><span>Panasonic</span><span>ASUS ProArt</span><span>GoChek</span></div>
+</section>
+
+<!-- ===== work ===== -->
+<style>
+#work{padding-top:clamp(80px,10vw,140px);padding-bottom:clamp(80px,10vw,140px)}
+.whead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;padding:0 var(--pad)}
+.whead h2 sup{font-size:.28em;vertical-align:top;margin-left:.2em;color:var(--gold);letter-spacing:0}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{background:rgba(255,255,255,.07);border:0;color:#d8d3ca;border-radius:99px;padding:0 18px;min-height:44px;font:500 13px/1 var(--f);text-transform:uppercase;cursor:pointer;flex:none}
+.filters button[aria-pressed=true]{background:#efe9dd;color:#16120a}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px;padding:0 var(--pad)}
+.card{all:unset;box-sizing:border-box;cursor:pointer;position:relative;display:flex;flex-direction:column;justify-content:flex-end;border-radius:20px;overflow:hidden;aspect-ratio:4/5;padding:22px;background:#111;isolation:isolate}
+.card:focus-visible{outline:2px solid var(--g2);outline-offset:3px}
+.card .bg{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.card:hover .bg{transform:scale(1.06)}
+.card .sh{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.1),rgba(0,0,0,0) 30%,rgba(0,0,0,.88))}
+.card .no{position:absolute;top:18px;left:22px;font-size:13px;font-weight:500;letter-spacing:.04em}
+.card .pl{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;background:rgba(239,233,221,.92);display:grid;place-items:center}
+.card small{color:var(--gold);font-weight:500;font-size:13px;text-transform:uppercase;letter-spacing:.02em}
+.card h3{font-size:clamp(22px,2.2vw,30px);margin-top:6px;color:#fff;line-height:1.05}
+.card p{margin:6px 0 0;color:#aaa49b;font-size:14px}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
+/* pinned horizontal mode */
+#work.hz{--cw:min(78vw,440px,max(200px,calc((100svh - 300px)*.8)));height:100vh;height:100svh;padding:90px 0 22px;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+#work.hz .grid{display:flex;gap:clamp(12px,1.6vw,22px);width:max-content;min-width:100%;padding:0 calc((100vw - var(--cw))/2);margin-top:28px;will-change:transform}
+#work.hz .card{flex:none;width:var(--cw);aspect-ratio:4/5;transform:scale(var(--s,1))}
+#work.hz .card .bg{transform:translateX(var(--px,0px)) scale(1.16);transition:none}
+#work.hz .filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;max-width:100%}
+#work.hz .filters::-webkit-scrollbar{display:none}
+.hzbar{display:flex;align-items:center;gap:14px;justify-content:center;margin-top:20px;color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums;letter-spacing:.04em}
+.hzbar b{display:block;width:min(240px,40vw);height:1px;background:rgba(255,255,255,.2);overflow:hidden}
+.hzbar i{display:block;height:100%;background:var(--gold);transform-origin:0 50%;transform:scaleX(0)}
+</style>
+<section id="work" aria-labelledby="t-work">
+  <div class="whead">
+    <h2 id="t-work"><span lang="vi">Dự án</span><span lang="en">Work</span><sup id="workN">08</sup></h2>
+    <div class="filters" role="group" aria-label="Filter">
+      <button type="button" data-f="all" aria-pressed="true"><span lang="vi">Tất cả</span><span lang="en">All</span></button>
+      <button type="button" data-f="social" aria-pressed="false">Short-form</button>
+      <button type="button" data-f="film" aria-pressed="false">Brand film</button>
+      <button type="button" data-f="event" aria-pressed="false"><span lang="vi">Sự kiện</span><span lang="en">Event</span></button>
+      <button type="button" data-f="review" aria-pressed="false">Review · KOC</button>
+    </div>
+  </div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<!-- ===== services ===== -->
+<style>
+.state{font-size:clamp(30px,4.6vw,72px);line-height:1.1;text-transform:uppercase;letter-spacing:-.035em;font-weight:300;max-width:20ch;margin:0}
+.svnote{margin:22px 0 0;color:#b9b3a9;font-size:clamp(17px,1.5vw,20px)}
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:clamp(50px,7vw,100px)}
+.sv{position:relative;border-top:1px solid var(--line);padding-top:26px;overflow:hidden}
+.sv .big{display:block;font-size:clamp(120px,16vw,260px);line-height:.8;font-weight:500;color:transparent;-webkit-text-stroke:1.2px rgba(233,201,127,.8);letter-spacing:-.06em;margin-bottom:24px}
+.sv h3{font-size:clamp(26px,2.8vw,40px);line-height:1.05}
+.sv>p{color:#b9b3a9;font-size:18px;margin:14px 0 0;max-width:40ch}
+.sv ul{list-style:none;padding:0;margin:26px 0 0;border-top:1px solid var(--line)}
+.sv li{padding:14px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:baseline;color:#ddd7cd}
+.sv li::before{content:"+";color:var(--gold);font-weight:400}
+.sv .for{color:var(--mute);font-size:15px;margin-top:20px}
+@media(max-width:760px){.svc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="services" aria-labelledby="t-svc">
+  <p class="lbl" style="margin:0 0 22px"><span lang="vi">Dịch vụ</span><span lang="en">Services</span></p>
+  <h2 id="t-svc" class="state"><span lang="vi">Từ ý tưởng đến hậu kỳ — <i class="gold">làm đến cùng</i>.</span><span lang="en">From idea to final cut — <i class="gold">all the way</i>.</span></h2>
+  <p class="svnote"><span lang="vi">Nhận thêm phim thương hiệu và video sự kiện theo dự án.</span><span lang="en">Brand films and event videos also available per project.</span></p>
+  <div class="svc">
+    <article class="sv">
+      <span class="big" aria-hidden="true">S</span>
+      <p class="lbl" style="margin:0 0 8px;color:var(--gold)">Short-form</p>
+      <h3><span lang="vi">Video ngắn cho thương hiệu</span><span lang="en">Short-form for brands</span></h3>
+      <p><span lang="vi">Series TikTok, Reels, Shorts theo chiến dịch hoặc theo tháng.</span><span lang="en">TikTok, Reels and Shorts series — per campaign or monthly.</span></p>
+      <ul>
+        <li><span lang="vi">Ý tưởng, hook và kịch bản theo brief</span><span lang="en">Ideas, hooks and scripts from your brief</span></li>
+        <li><span lang="vi">Ekip và thiết bị quay tận nơi</span><span lang="en">Crew and gear on location</span></li>
+        <li><span lang="vi">Chữ, motion, âm thanh, phụ đề theo guideline brand</span><span lang="en">Type, motion, sound and captions to your guideline</span></li>
+        <li><span lang="vi">Xuất đủ tỉ lệ 9:16 · 1:1 · 16:9</span><span lang="en">Delivered in 9:16 · 1:1 · 16:9</span></li>
+      </ul>
+      <p class="for"><span lang="vi">Phù hợp: brand ra mắt sản phẩm, chiến dịch theo mùa, agency cần thêm đội sản xuất.</span><span lang="en">Best for: launches, seasonal campaigns and agencies that need an extra production team.</span></p>
+    </article>
+    <article class="sv">
+      <span class="big" aria-hidden="true">R</span>
+      <p class="lbl" style="margin:0 0 8px;color:var(--gold)">Review · KOC</p>
+      <h3><span lang="vi">Review sản phẩm từ người trong nghề</span><span lang="en">Reviews from inside the craft</span></h3>
+      <p><span lang="vi">Đã hợp tác cùng Nikon, Panasonic, ASUS ProArt, GoChek.</span><span lang="en">Partnered with Nikon, Panasonic, ASUS ProArt and GoChek.</span></p>
+      <ul>
+        <li><span lang="vi">Đăng trên @dienhoido — TikTok, YouTube, Facebook</span><span lang="en">Published on @dienhoido — TikTok, YouTube, Facebook</span></li>
+        <li><span lang="vi">Kịch bản bám key message, duyệt trước khi quay</span><span lang="en">Script built on your key messages, approved first</span></li>
+        <li><span lang="vi">Bản cắt riêng cho bán hàng</span><span lang="en">A separate cut built to sell</span></li>
+        <li><span lang="vi">Quyền sử dụng nội dung rõ ràng</span><span lang="en">Clear content usage rights</span></li>
+      </ul>
+      <p class="for"><span lang="vi">Phù hợp: máy quay, phụ kiện, đồ công nghệ, phần mềm sáng tạo.</span><span lang="en">Best for: cameras, accessories, tech and creative software.</span></p>
+    </article>
+  </div>
 </section>
 
 <!-- ===== numbers (awards-style ledger) ===== -->
@@ -173,104 +280,11 @@ html:not(.mo) .intro{position:relative;left:0;right:0;bottom:auto;margin-top:40p
     <div class="tbl">
       <div class="trow"><span lang="vi">Một buổi quay ra</span><span lang="en">One shoot day makes</span><b class="gold" data-n="7" data-pre="1 → ">1 → 7</b></div>
       <div class="trow"><span lang="vi">Kênh TikTok DN tự vận hành</span><span lang="en">TikTok channels run in-house</span><b data-n="3" data-pad="3">003</b></div>
-      <div class="trow"><span lang="vi">Video mỗi tháng / kênh</span><span lang="en">Videos a month / channel</span><b data-n="28" data-pad="3">028</b></div>
-      <div class="trow"><span lang="vi">View một video DN sản xuất</span><span lang="en">Views on a single DN video</span><b data-n="345" data-suf="K">345K</b></div>
+      <div class="trow"><span lang="vi">Video/tháng cho một kênh</span><span lang="en">Videos a month, one channel</span><b data-n="28" data-pad="3">028</b></div>
+      <div class="trow"><span lang="vi">Lượt xem video nổi bật nhất</span><span lang="en">Views on our top video</span><b data-n="345" data-suf="K">345K</b></div>
       <div class="trow"><span lang="vi">Lượt thích kênh @migideeii</span><span lang="en">Likes on @migideeii</span><b class="gold" data-n="586" data-suf="K+">586K+</b></div>
-      <div class="trow"><span lang="vi">Nền tảng: TikTok · Reels · Shorts</span><span lang="en">Platforms: TikTok · Reels · Shorts</span><b data-n="3" data-pad="3">003</b></div>
+      <div class="trow"><span lang="vi">Thương hiệu đã hợp tác</span><span lang="en">Brands worked with</span><b data-n="12" data-pad="3">012</b></div>
     </div>
-  </div>
-</section>
-
-<!-- ===== work ===== -->
-<style>
-#work{padding-top:clamp(80px,10vw,140px);padding-bottom:clamp(80px,10vw,140px)}
-.whead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;padding:0 var(--pad)}
-.whead h2 sup{font-size:.28em;vertical-align:top;margin-left:.2em;color:var(--gold);letter-spacing:0}
-.filters{display:flex;gap:8px;flex-wrap:wrap}
-.filters button{background:rgba(255,255,255,.07);border:0;color:#d8d3ca;border-radius:99px;padding:0 18px;min-height:40px;font:500 13px/1 var(--f);text-transform:uppercase;cursor:pointer;flex:none}
-.filters button[aria-pressed=true]{background:#efe9dd;color:#16120a}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px;padding:0 var(--pad)}
-.card{all:unset;box-sizing:border-box;cursor:pointer;position:relative;display:flex;flex-direction:column;justify-content:flex-end;border-radius:20px;overflow:hidden;aspect-ratio:4/5;padding:22px;background:#111;isolation:isolate}
-.card:focus-visible{outline:2px solid var(--g2);outline-offset:3px}
-.card .bg{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
-.card:hover .bg{transform:scale(1.06)}
-.card .sh{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.1),rgba(0,0,0,0) 30%,rgba(0,0,0,.88))}
-.card .no{position:absolute;top:18px;left:22px;font-size:13px;font-weight:500;letter-spacing:.04em}
-.card .pl{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;background:rgba(239,233,221,.92);display:grid;place-items:center}
-.card small{color:var(--gold);font-weight:500;font-size:13px;text-transform:uppercase;letter-spacing:.02em}
-.card h3{font-size:clamp(22px,2.2vw,30px);margin-top:6px;color:#fff;line-height:1.05}
-.card p{margin:6px 0 0;color:#aaa49b;font-size:14px}
-@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
-/* pinned horizontal mode */
-#work.hz{--cw:min(78vw,440px,calc((100svh - 300px)*.8));height:100vh;height:100svh;padding:90px 0 22px;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
-#work.hz .grid{display:flex;gap:clamp(12px,1.6vw,22px);width:max-content;min-width:100%;padding:0 calc((100vw - var(--cw))/2);margin-top:28px;will-change:transform}
-#work.hz .card{flex:none;width:var(--cw);aspect-ratio:4/5;transform:scale(var(--s,1))}
-#work.hz .card .bg{transform:translateX(var(--px,0px)) scale(1.16);transition:none}
-#work.hz .filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;max-width:100%}
-#work.hz .filters::-webkit-scrollbar{display:none}
-.hzbar{display:flex;align-items:center;gap:14px;justify-content:center;margin-top:20px;color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums;letter-spacing:.04em}
-.hzbar b{display:block;width:min(240px,40vw);height:1px;background:rgba(255,255,255,.2);overflow:hidden}
-.hzbar i{display:block;height:100%;background:var(--gold);transform-origin:0 50%;transform:scaleX(0)}
-</style>
-<section id="work" aria-labelledby="t-work">
-  <div class="whead">
-    <h2 id="t-work"><span lang="vi">Dự án</span><span lang="en">Work</span><sup id="workN">08</sup></h2>
-    <div class="filters" role="group" aria-label="Filter">
-      <button type="button" data-f="all" aria-pressed="true"><span lang="vi">Tất cả</span><span lang="en">All</span></button>
-      <button type="button" data-f="social" aria-pressed="false">Social</button>
-      <button type="button" data-f="film" aria-pressed="false">Brand film</button>
-      <button type="button" data-f="event" aria-pressed="false"><span lang="vi">Sự kiện</span><span lang="en">Event</span></button>
-      <button type="button" data-f="review" aria-pressed="false">Review · KOC</button>
-    </div>
-  </div>
-  <div class="grid" id="grid"></div>
-</section>
-
-<!-- ===== services ===== -->
-<style>
-.state{font-size:clamp(30px,4.6vw,72px);line-height:1.1;text-transform:uppercase;letter-spacing:-.035em;font-weight:300;max-width:20ch;margin:0}
-.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:clamp(50px,7vw,100px)}
-.sv{position:relative;border-top:1px solid var(--line);padding-top:26px;overflow:hidden}
-.sv .big{display:block;font-size:clamp(120px,16vw,260px);line-height:.8;font-weight:500;color:transparent;-webkit-text-stroke:1.2px rgba(233,201,127,.8);letter-spacing:-.06em;margin-bottom:24px}
-.sv h3{font-size:clamp(26px,2.8vw,40px);line-height:1.05}
-.sv>p{color:#b9b3a9;font-size:18px;margin:14px 0 0;max-width:40ch}
-.sv ul{list-style:none;padding:0;margin:26px 0 0;border-top:1px solid var(--line)}
-.sv li{padding:14px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:baseline;color:#ddd7cd}
-.sv li::before{content:"+";color:var(--gold);font-weight:400}
-.sv .for{color:var(--mute);font-size:15px;margin-top:20px}
-@media(max-width:760px){.svc{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" id="services" aria-labelledby="t-svc">
-  <p class="lbl" style="margin:0 0 22px"><span lang="vi">Dịch vụ</span><span lang="en">Services</span></p>
-  <h2 id="t-svc" class="state"><span lang="vi">Trọn gói từ ý tưởng, quay đến hậu kỳ — <i class="gold">làm đến cùng</i>.</span><span lang="en">End to end, from idea and shoot to post — <i class="gold">all the way</i>.</span></h2>
-  <div class="svc">
-    <article class="sv">
-      <span class="big" aria-hidden="true">S</span>
-      <p class="lbl" style="margin:0 0 8px;color:var(--gold)">Short-form</p>
-      <h3><span lang="vi">Video ngắn cho thương hiệu</span><span lang="en">Short-form for brands</span></h3>
-      <p><span lang="vi">Series TikTok, Reels, Shorts theo chiến dịch hoặc theo tháng.</span><span lang="en">TikTok, Reels and Shorts series — per campaign or monthly.</span></p>
-      <ul>
-        <li><span lang="vi">Ý tưởng, hook và kịch bản theo brief</span><span lang="en">Ideas, hooks and scripts from your brief</span></li>
-        <li><span lang="vi">Ekip và thiết bị quay tận nơi</span><span lang="en">Crew and gear on location</span></li>
-        <li><span lang="vi">Chữ, motion, âm thanh, phụ đề theo guideline brand</span><span lang="en">Type, motion, sound and captions to your guideline</span></li>
-        <li><span lang="vi">Xuất đủ tỉ lệ 9:16 · 1:1 · 16:9</span><span lang="en">Delivered in 9:16 · 1:1 · 16:9</span></li>
-      </ul>
-      <p class="for"><span lang="vi">Dành cho brand ra mắt sản phẩm, chiến dịch mùa vụ, agency cần đội sản xuất.</span><span lang="en">For launches, seasonal campaigns and agencies that need a production team.</span></p>
-    </article>
-    <article class="sv">
-      <span class="big" aria-hidden="true">R</span>
-      <p class="lbl" style="margin:0 0 8px;color:var(--gold)">Review · KOC</p>
-      <h3><span lang="vi">Review sản phẩm, bởi người làm nghề</span><span lang="en">Reviews by a working creator</span></h3>
-      <p><span lang="vi">Đã hợp tác cùng Nikon, Panasonic, ASUS ProArt, GoChek.</span><span lang="en">Partnered with Nikon, Panasonic, ASUS ProArt and GoChek.</span></p>
-      <ul>
-        <li><span lang="vi">Đăng trên @dienhoido — TikTok, YouTube, Facebook</span><span lang="en">Published on @dienhoido — TikTok, YouTube, Facebook</span></li>
-        <li><span lang="vi">Kịch bản bám key message, duyệt trước khi quay</span><span lang="en">Script built on your key messages, approved first</span></li>
-        <li><span lang="vi">Bản cắt tập trung bán hàng</span><span lang="en">A sales-focused cut for commerce</span></li>
-        <li><span lang="vi">Quyền sử dụng nội dung rõ ràng</span><span lang="en">Clear content usage rights</span></li>
-      </ul>
-      <p class="for"><span lang="vi">Dành cho máy quay, phụ kiện, công nghệ, phần mềm sáng tạo.</span><span lang="en">For cameras, accessories, tech and creative software.</span></p>
-    </article>
   </div>
 </section>
 
@@ -290,9 +304,9 @@ html:not(.mo) .intro{position:relative;left:0;right:0;bottom:auto;margin-top:40p
   <div class="proc">
     <div class="prow"><span class="n">01</span><h3><span lang="vi">Nhận brief</span><span lang="en">Brief</span></h3><p><span lang="vi">Sản phẩm, khách hàng, mục tiêu, guideline.</span><span lang="en">Product, audience, goals, guidelines.</span></p></div>
     <div class="prow"><span class="n">02</span><h3><span lang="vi">Kịch bản</span><span lang="en">Script</span></h3><p><span lang="vi">Ý tưởng, hook, shot list để bạn duyệt.</span><span lang="en">Ideas, hooks, shot list for approval.</span></p></div>
-    <div class="prow"><span class="n">03</span><h3><span lang="vi">Quay</span><span lang="en">Shoot</span></h3><p><span lang="vi">Một buổi quay, nhiều video.</span><span lang="en">One shoot day, many videos.</span></p></div>
-    <div class="prow"><span class="n">04</span><h3><span lang="vi">Dựng &amp; duyệt</span><span lang="en">Edit &amp; review</span></h3><p><span lang="vi">Motion, âm thanh. Bạn duyệt trước khi chốt.</span><span lang="en">Motion, sound. You approve before lock.</span></p></div>
-    <div class="prow"><span class="n">05</span><h3><span lang="vi">Bàn giao</span><span lang="en">Delivery</span></h3><p><span lang="vi">Đủ tỉ lệ, kèm caption gợi ý.</span><span lang="en">Every ratio, with captions.</span></p></div>
+    <div class="prow"><span class="n">03</span><h3><span lang="vi">Quay</span><span lang="en">Shoot</span></h3><p><span lang="vi">Gom cảnh, một buổi quay ra nhiều video.</span><span lang="en">One shoot day, a batch of videos.</span></p></div>
+    <div class="prow"><span class="n">04</span><h3><span lang="vi">Dựng &amp; duyệt</span><span lang="en">Edit &amp; review</span></h3><p><span lang="vi">Motion, âm thanh. Bạn duyệt trước khi chốt.</span><span lang="en">Motion, sound. You sign off before we lock.</span></p></div>
+    <div class="prow"><span class="n">05</span><h3><span lang="vi">Bàn giao</span><span lang="en">Delivery</span></h3><p><span lang="vi">Đủ tỉ lệ, kèm caption đăng bài gợi ý.</span><span lang="en">Every ratio, plus suggested post copy.</span></p></div>
   </div>
 </section>
 
@@ -301,7 +315,7 @@ html:not(.mo) .intro{position:relative;left:0;right:0;bottom:auto;margin-top:40p
 .cta{text-align:center}
 .cta .q{font-size:clamp(20px,2.2vw,30px);text-transform:uppercase;letter-spacing:-.02em;margin:0 0 20px;font-weight:300}
 .bounce{font-size:clamp(54px,10.5vw,170px);line-height:1.05;letter-spacing:-.05em;font-weight:500;margin:0;white-space:normal}
-.bounce .c{display:inline-block;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;will-change:transform}
+.bounce .c{display:inline-block;padding-top:.3em;margin-top:-.3em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;will-change:transform}
 .bounce .sp{display:inline-block;width:.25em}
 .brief{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,70px);align-items:start;margin-top:clamp(60px,8vw,110px);text-align:left}
 .contact{display:grid;gap:0;border-top:1px solid var(--line)}
@@ -309,13 +323,14 @@ html:not(.mo) .intro{position:relative;left:0;right:0;bottom:auto;margin-top:40p
 .contact a:hover{padding-left:12px}
 .contact small{color:var(--mute);font-size:13px;display:block;text-transform:uppercase}
 .contact strong{font-size:clamp(19px,1.8vw,24px);font-weight:400;overflow-wrap:anywhere}
-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;background:rgba(20,19,17,.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,3vw,34px)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;background:rgba(20,19,17,.9);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,3vw,34px)}
 .f{display:grid;gap:6px}.f.full{grid-column:1/-1}
 label,.legend{font-size:13px;color:#d8d3ca;font-weight:500;text-transform:uppercase;letter-spacing:.01em}
 input,select,textarea{width:100%;background:rgba(255,255,255,.06);border:1px solid transparent;color:var(--ink);border-radius:12px;padding:12px 14px;font:300 16px/1.4 var(--f);min-height:48px;transition:border-color .2s}
 select option{background:#151412}
 textarea{min-height:120px;resize:vertical}
 input:focus,select:focus,textarea:focus{border-color:var(--g2);outline:none}
+[aria-invalid=true]{border-color:#ff9f6e}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips label{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid transparent;border-radius:99px;padding:0 16px;min-height:44px;cursor:pointer;text-transform:none;font-weight:400;font-size:15px}
 .chips input{width:auto;min-height:0;accent-color:#e3c27a}
@@ -328,11 +343,11 @@ input:focus,select:focus,textarea:focus{border-color:var(--g2);outline:none}
 @media(max-width:800px){.brief{grid-template-columns:minmax(0,1fr)}form{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band cta" id="brief" aria-labelledby="t-brief">
-  <p class="q"><span lang="vi">Ý tưởng lớn của bạn đã sẵn sàng?</span><span lang="en">Is your big idea ready to go?</span></p>
-  <h2 id="t-brief" class="bounce"><span lang="vi" data-split>Đi đến cùng nhé!</span><span lang="en" data-split>Let's go all the way!</span></h2>
+  <p class="q"><span lang="vi">Có sản phẩm cần lên video?</span><span lang="en">Got a product to put on screen?</span></p>
+  <h2 id="t-brief" class="bounce"><span lang="vi" data-split>Bắt đầu từ brief.</span><span lang="en" data-split>Start with a brief.</span></h2>
   <div class="brief">
     <div>
-      <p class="state" style="font-size:clamp(24px,2.6vw,38px);margin-bottom:28px"><span lang="vi">Điền brief hai phút. DN phản hồi kèm hướng triển khai và báo giá.</span><span lang="en">A two-minute brief. We reply with an approach and a quote.</span></p>
+      <p class="state" style="font-size:clamp(24px,2.6vw,38px);margin-bottom:28px"><span lang="vi">Điền brief chỉ mất 2 phút. DN phản hồi kèm hướng triển khai và báo giá.</span><span lang="en">Two minutes to fill in. We reply with an approach and a quote.</span></p>
       <div class="contact">
         <a href="mailto:diennguyen@dn-production.com"><small>Email</small><strong>diennguyen@dn-production.com</strong></a>
         <a href="https://zalo.me/0938137448" target="_blank" rel="noopener"><small>Zalo · Hotline</small><strong>0938 137 448</strong></a>
@@ -340,26 +355,26 @@ input:focus,select:focus,textarea:focus{border-color:var(--g2);outline:none}
       </div>
     </div>
     <form id="form" novalidate>
-      <div class="f"><label for="b-co"><span lang="vi">Thương hiệu / công ty *</span><span lang="en">Brand / company *</span></label><input id="b-co" autocomplete="organization"></div>
-      <div class="f"><label for="b-name"><span lang="vi">Người liên hệ *</span><span lang="en">Contact person *</span></label><input id="b-name" autocomplete="name"></div>
-      <div class="f"><label for="b-mail">Email *</label><input id="b-mail" type="email" autocomplete="email"></div>
+      <div class="f"><label for="b-co"><span lang="vi">Thương hiệu / công ty *</span><span lang="en">Brand / company *</span></label><input id="b-co" autocomplete="organization" required aria-required="true"></div>
+      <div class="f"><label for="b-name"><span lang="vi">Người liên hệ *</span><span lang="en">Contact person *</span></label><input id="b-name" autocomplete="name" required aria-required="true"></div>
+      <div class="f"><label for="b-mail">Email *</label><input id="b-mail" type="email" autocomplete="email" required aria-required="true"></div>
       <div class="f"><label for="b-phone"><span lang="vi">Điện thoại / Zalo</span><span lang="en">Phone / Zalo</span></label><input id="b-phone" type="tel" autocomplete="tel"></div>
-      <div class="f full"><span class="legend"><span lang="vi">Bạn cần loại video nào? *</span><span lang="en">What do you need? *</span></span>
+      <fieldset class="f full" style="border:0;padding:0;margin:0"><legend class="legend" style="padding:0;margin-bottom:6px"><span lang="vi">Bạn cần loại video nào? *</span><span lang="en">What do you need? *</span></legend>
         <div class="chips" id="b-type">
           <label><input type="checkbox" value="Short-form brand"><span lang="vi">Short-form cho brand</span><span lang="en">Brand short-form</span></label>
           <label><input type="checkbox" value="Review / KOC">Review · KOC</label>
           <label><input type="checkbox" value="Brand film / Event"><span lang="vi">Phim thương hiệu · sự kiện</span><span lang="en">Brand film · event</span></label>
           <label><input type="checkbox" value="Other"><span lang="vi">Khác</span><span lang="en">Other</span></label>
         </div>
-      </div>
-      <div class="f"><label for="b-qty"><span lang="vi">Số lượng video</span><span lang="en">Number of videos</span></label><select id="b-qty"><option>1–3</option><option>4–10</option><option>11–30</option><option>30+</option></select></div>
-      <div class="f"><label for="b-budget"><span lang="vi">Ngân sách dự kiến</span><span lang="en">Estimated budget</span></label><select id="b-budget"><option value="?">—</option><option>&lt; 20.000.000đ</option><option>20–50.000.000đ</option><option>50–100.000.000đ</option><option>&gt; 100.000.000đ</option></select></div>
-      <div class="f"><label for="b-date"><span lang="vi">Ngày cần bàn giao</span><span lang="en">Delivery date</span></label><input id="b-date" type="date"></div>
+      </fieldset>
+      <div class="f"><label for="b-qty"><span lang="vi">Số video dự kiến</span><span lang="en">Estimated number of videos</span></label><select id="b-qty"><option>1–3</option><option>4–10</option><option>11–30</option><option>30+</option></select></div>
+      <div class="f"><label for="b-budget"><span lang="vi">Ngân sách dự kiến</span><span lang="en">Estimated budget</span></label><select id="b-budget"><option value="?">Chưa xác định · Not sure yet</option><option>Dưới 20 triệu · Under 20M VND</option><option>20–50 triệu · 20–50M VND</option><option>50–100 triệu · 50–100M VND</option><option>Trên 100 triệu · Over 100M VND</option></select></div>
+      <div class="f"><label for="b-date"><span lang="vi">Hạn bàn giao mong muốn</span><span lang="en">Target delivery date</span></label><input id="b-date" type="date"></div>
       <div class="f"><label for="b-src"><span lang="vi">Bạn biết DN qua đâu?</span><span lang="en">How did you find us?</span></label><select id="b-src"><option>TikTok / YouTube</option><option>Facebook</option><option>Giới thiệu · Referral</option><option>Agency</option><option>Google</option></select></div>
       <div class="f full"><label for="b-ref"><span lang="vi">Link sản phẩm / video tham khảo</span><span lang="en">Product link / reference videos</span></label><input id="b-ref" type="url" placeholder="https://"></div>
-      <div class="f full"><label for="b-msg"><span lang="vi">Mô tả ngắn: sản phẩm, mục tiêu, key message *</span><span lang="en">Short description: product, goal, key message *</span></label><textarea id="b-msg"></textarea></div>
+      <div class="f full"><label for="b-msg"><span lang="vi">Mô tả ngắn: sản phẩm, mục tiêu, key message *</span><span lang="en">Short description: product, goal, key message *</span></label><textarea id="b-msg" required aria-required="true"></textarea></div>
       <p class="err f full" id="err" role="alert"></p>
-      <div class="f full"><button class="btn" type="submit"><span lang="vi">Tạo brief</span><span lang="en">Create brief</span></button></div>
+      <div class="f full"><button class="btn" type="submit"><span lang="vi">Xong — chọn cách gửi →</span><span lang="en">Done — choose how to send →</span></button><p class="note" style="margin-top:4px"><span lang="vi">Chưa có brief hoàn chỉnh? Nhắn Zalo 0938 137 448 cũng được.</span><span lang="en">No full brief yet? A Zalo message to 0938 137 448 works too.</span></p></div>
       <div class="result" id="result" hidden>
         <strong style="color:var(--gold)"><span lang="vi">Brief đã sẵn sàng. Chọn cách gửi:</span><span lang="en">Your brief is ready. Choose how to send it:</span></strong>
         <pre id="out" data-lenis-prevent></pre>
@@ -386,7 +401,7 @@ footer{padding:0 var(--pad) 28px;border-top:1px solid var(--line);background:lin
 <footer>
   <div class="fcols">
     <p><span lang="vi">TP. Hồ Chí Minh</span><span lang="en">Ho Chi Minh City</span><br>Việt Nam</p>
-    <p><a href="https://www.tiktok.com/@dienhoido" target="_blank" rel="noopener">TikTok</a><br><a href="https://www.tiktok.com/@dienhoido" target="_blank" rel="noopener">YouTube · Facebook</a></p>
+    <p><span class="lbl">TikTok · YouTube · Facebook</span><br><a href="https://www.tiktok.com/@dienhoido" target="_blank" rel="noopener">@dienhoido</a></p>
     <p><span class="lbl">Email</span><br><a href="mailto:diennguyen@dn-production.com">diennguyen@dn-production.com</a></p>
     <p><span class="lbl">Zalo</span><br><a href="https://zalo.me/0938137448" target="_blank" rel="noopener">0938 137 448</a></p>
   </div>
@@ -402,7 +417,7 @@ dialog::backdrop{background:rgba(0,0,0,.85);backdrop-filter:blur(10px)}
 .player.v{aspect-ratio:9/16;max-height:80vh;margin:0 auto;width:auto}
 .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .dbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 4px;flex-wrap:wrap}
-.dbar .x{background:#efe9dd;color:#16120a;border:0;border-radius:99px;min-height:40px;padding:0 18px;font:500 13px/1 var(--f);text-transform:uppercase;cursor:pointer}
+.dbar .x{background:#efe9dd;color:#16120a;border:0;border-radius:99px;min-height:44px;padding:0 18px;font:500 13px/1 var(--f);text-transform:uppercase;cursor:pointer}
 .dbar a{color:var(--gold);text-decoration:none;font-size:14px;text-transform:uppercase}
 </style>
 <dialog id="dlg" aria-label="Video" data-lenis-prevent>
@@ -429,21 +444,21 @@ const $=id=>document.getElementById(id);
 const pad=n=>String(n).padStart(2,'0');
 let lang='vi',cur='all';
 try{lang=localStorage.getItem('dn-lang')||'vi'}catch(e){}
-$('clients').innerHTML=clients.map(c=>'<span>'+esc(c)+'</span>').join('');
+if(!['vi','en'].includes(lang))lang='vi';
 $('brandN').textContent=pad(clients.length)+' brands';
 const tri='<svg width="14" height="14" viewBox="0 0 16 16"><path d="M4 2l10 6-10 6z" fill="#16120a"/></svg>';
-function draw(){
+function draw(src){
  const list=work.map((w,i)=>({w,i})).filter(o=>cur==='all'||o.w.k===cur);
  $('workN').textContent=pad(list.length);
- $('grid').innerHTML=list.map(({w,i},n)=>'<button class="card" type="button" data-i="'+i+'">'+
+ $('grid').innerHTML=list.map(({w,i},n)=>(w.url?'<a class="card" href="'+esc(w.url)+'" target="_blank" rel="noopener" data-i="'+i+'">':'<button class="card" type="button" data-i="'+i+'">')+
   '<span class="bg" style="background-image:'+(w.id?"url('https://drive.google.com/thumbnail?id="+esc(w.id)+"&sz=w900'),":'')+'radial-gradient(120% 90% at 70% 10%,hsl('+w.h+' 40% 26%),#0b0b0c 70%)"></span>'+
   '<span class="sh"></span><span class="no">'+pad(n+1)+'</span><span class="pl">'+tri+'</span>'+
-  '<small>'+esc(w.b)+'</small><h3>'+esc(w.t[lang])+'</h3><p>'+esc(w.y)+'</p></button>').join('');
- document.dispatchEvent(new Event('dn:draw'));
+  '<small>'+esc(w.b)+'</small><h3>'+esc(w.t[lang])+'</h3><p>'+esc(w.y)+'</p>'+(w.url?'</a>':'</button>')).join('');
+ document.dispatchEvent(new CustomEvent('dn:draw',{detail:src||'lang'}));
 }
 $('grid').addEventListener('click',e=>{
  const c=e.target.closest('.card');if(!c)return;const w=work[+c.dataset.i];
- if(w.url){const a=document.createElement('a');a.href=w.url;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();return}
+ if(w.url)return;
  $('player').className='player'+(w.v?' v':'');
  $('player').innerHTML='<iframe src="'+D+esc(w.id)+'/preview" allow="autoplay; fullscreen" allowfullscreen title="'+esc(w.b)+'"></iframe>';
  $('dt').textContent=w.b+' — '+w.t[lang];$('dopen').href=D+w.id+'/view';
@@ -453,14 +468,16 @@ const closeD=()=>{$('dlg').close();$('player').innerHTML=''};
 $('dclose').addEventListener('click',closeD);
 $('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))closeD()});
 $('dlg').addEventListener('close',()=>{$('player').innerHTML=''});
-document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{cur=b.dataset.f;document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()}));
-function setLang(l){lang=l;document.documentElement.dataset.lang=l;document.documentElement.lang=l;$('langq').textContent=l.toUpperCase();document.querySelectorAll('.menu .lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));try{localStorage.setItem('dn-lang',l)}catch(e){}draw();document.dispatchEvent(new Event('dn:lang'))}
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{cur=b.dataset.f;document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw('filter')}));
+function setLang(l){lang=l;document.documentElement.dataset.lang=l;document.documentElement.lang=l;$('langq').textContent=l.toUpperCase();$('langq').setAttribute('aria-label',l==='vi'?'Switch to English':'Chuyển sang tiếng Việt');document.querySelectorAll('.menu .lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));try{localStorage.setItem('dn-lang',l)}catch(e){}draw();document.dispatchEvent(new Event('dn:lang'))}
 document.querySelectorAll('.menu .lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
 $('langq').addEventListener('click',()=>setLang(lang==='vi'?'en':'vi'));
 setLang(lang);
 // menu
 const menu=$('menu'),mb=$('menuBtn');
-const setMenu=o=>{menu.classList.toggle('open',o);mb.setAttribute('aria-expanded',o)};
+const setMenu=o=>{const was=menu.classList.contains('open');menu.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);if(o)setTimeout(()=>$('menuX').focus(),60);else if(was)mb.focus()};
+menu.addEventListener('keydown',e=>{if(e.key!=='Tab')return;const f=[...menu.querySelectorAll('a,button')],a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}});
+document.addEventListener('pointerdown',e=>{if(menu.classList.contains('open')&&!menu.contains(e.target)&&!mb.contains(e.target))setMenu(false)});
 mb.addEventListener('click',()=>setMenu(!menu.classList.contains('open')));
 $('menuX').addEventListener('click',()=>setMenu(false));
 menu.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
@@ -473,7 +490,9 @@ $('form').addEventListener('submit',e=>{
  const types=[...document.querySelectorAll('#b-type input:checked')].map(i=>i.value);
  const mail=$('b-mail').value.trim();
  const ok=$('b-co').value.trim()&&$('b-name').value.trim()&&(mail.split('@').length===2&&mail.split('@')[1].includes('.')&&!mail.includes(' '))&&types.length&&$('b-msg').value.trim();
- if(!ok){$('err').textContent=T[lang].need;$('result').hidden=true;return}
+ const bad=[];if(!$('b-co').value.trim())bad.push('b-co');if(!$('b-name').value.trim())bad.push('b-name');if(!(mail.split('@').length===2&&mail.split('@')[1].includes('.')&&!mail.includes(' ')))bad.push('b-mail');if(!$('b-msg').value.trim())bad.push('b-msg');
+ ['b-co','b-name','b-mail','b-msg'].forEach(f=>{if(bad.includes(f)){$(f).setAttribute('aria-invalid','true');$(f).setAttribute('aria-describedby','err')}else{$(f).removeAttribute('aria-invalid');$(f).removeAttribute('aria-describedby')}});
+ if(!ok){$('err').textContent=T[lang].need;$('result').hidden=true;const first=bad[0]?$(bad[0]):document.querySelector('#b-type input');if(first)first.focus({preventScroll:false});return}
  $('err').textContent='';const b=$('b-budget').value;
  text=['BRIEF DỰ ÁN — DN PRODUCTION','Thương hiệu: '+$('b-co').value.trim(),'Liên hệ: '+$('b-name').value.trim()+' · '+mail+($('b-phone').value?' · '+$('b-phone').value.trim():''),'Loại video: '+types.join(', '),'Số lượng: '+$('b-qty').value,'Ngân sách: '+(b==='?'?'chưa xác định':b),'Bàn giao: '+($('b-date').value||'linh hoạt'),'Nguồn: '+$('b-src').value,'Tham khảo: '+($('b-ref').value||'—'),'','Mô tả:',$('b-msg').value.trim()].join(String.fromCharCode(10));
  $('out').textContent=text;
@@ -481,8 +500,8 @@ $('form').addEventListener('submit',e=>{
  $('result').hidden=false;if(window.dnLenis)window.dnLenis.scrollTo($('result'),{offset:-120});else $('result').scrollIntoView({behavior:'smooth',block:'nearest'});
  try{localStorage.removeItem('dn-draft')}catch(e){}
 });
-$('send-zalo').addEventListener('click',async()=>{
- try{await navigator.clipboard.writeText(text);$('note').textContent=T[lang].copied}catch(e){$('note').textContent=T[lang].nocopy}
+$('send-zalo').addEventListener('click',()=>{
+ try{navigator.clipboard.writeText(text).then(()=>{$('note').textContent=T[lang].copied},()=>{$('note').textContent=T[lang].nocopy})}catch(e){$('note').textContent=T[lang].nocopy}
  const a=document.createElement('a');a.href='https://zalo.me/0938137448';a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
 });
 const fields=['b-co','b-name','b-mail','b-phone','b-msg','b-ref'];
@@ -498,7 +517,7 @@ fit();addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.30/dist/lenis.min.js"></script>
 <script>
 /* Scroll choreography. Shared state for the WebGL scene lives on window.DNGL. */
-window.DNGL={morph:0,dim:0,page:0,mx:0,my:0};
+window.DNGL={morph:0,dim:0,page:0,mx:9,my:9,idle:false};
 (()=>{
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(!window.gsap||!window.ScrollTrigger||RM)return;
@@ -506,7 +525,8 @@ gsap.registerPlugin(ScrollTrigger);ScrollTrigger.config({ignoreMobileResize:true
 const H=document.documentElement,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 H.classList.add('mo');
 const G=window.DNGL;
-addEventListener('pointermove',e=>{G.mx=e.clientX/innerWidth*2-1;G.my=-(e.clientY/innerHeight*2-1)},{passive:true});
+addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;G.mx=e.clientX/innerWidth*2-1;G.my=-(e.clientY/innerHeight*2-1)},{passive:true});
+H.addEventListener('mouseleave',()=>{G.mx=G.my=9});
 
 let lenis=null;
 if(window.Lenis){lenis=new Lenis({lerp:.08});window.dnLenis=lenis;lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}
@@ -514,42 +534,18 @@ $$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttri
 ScrollTrigger.create({start:0,end:'max',onUpdate:s=>{G.page=s.progress}});
 
 /* hero: wordmark sinks, dust bursts, intro lines rise */
-gsap.from('.word b',{opacity:0,scale:1.06,filter:'blur(18px)',duration:1.8,ease:'power3.out',delay:.2});
+gsap.from('#word',{y:70,duration:1.4,ease:'power4.out'});
 gsap.from(['.cross','#hint','header.top'],{opacity:0,duration:1.2,delay:.7,stagger:.1});
 const lines=$$('#intro .ln>span');
 const ht=gsap.timeline({scrollTrigger:{trigger:'.hero',start:'top top',end:'+=180%',pin:true,scrub:.7,onUpdate:s=>{G.morph=gsap.utils.clamp(0,1,(s.progress-.08)/.62)}}});
 gsap.set(lines,{yPercent:115});
 ht.to('.word b',{yPercent:110,ease:'power2.in',duration:.32},0)
-  .to('#hint',{opacity:0,duration:.15},0)
-  .to('.cross',{opacity:0,duration:.3},.1)
+  .fromTo('#hint',{opacity:1},{opacity:0,immediateRender:false,duration:.15},0)
+  .fromTo('.cross',{opacity:1},{opacity:0,immediateRender:false,duration:.3},.1)
   .to(lines,{yPercent:0,ease:'power3.out',duration:.35,stagger:.06},.45)
   .set({},{},1);
 /* after the hero the dust dims so text reads well */
 gsap.to(G,{dim:1,ease:'none',scrollTrigger:{trigger:'.hero',start:'bottom 80%',end:'bottom top',scrub:true}});
-
-/* brand rows slide opposite ways */
-$$('.rows div').forEach(r=>{const d=+r.dataset.dir;gsap.fromTo(r,{xPercent:d<0?0:-30},{xPercent:d<0?-30:0,ease:'none',scrollTrigger:{trigger:r,start:'top bottom',end:'bottom top',scrub:true}})});
-gsap.from('.wall span',{opacity:0,y:30,duration:.9,stagger:{amount:.6,from:'random'},ease:'power3.out',scrollTrigger:{trigger:'.wall',start:'top 85%'}});
-
-/* ledger rows count up */
-$$('.trow').forEach(r=>{const b=r.querySelector('b'),n=+b.dataset.n,pre=b.dataset.pre||'',suf=b.dataset.suf||'',pd=+b.dataset.pad||0,o={v:0};
- const fmt=v=>pre+(pd?String(Math.round(v)).padStart(pd,'0'):Math.round(v))+suf;b.textContent=fmt(0);
- ScrollTrigger.create({trigger:r,start:'top 90%',once:true,onEnter:()=>{r.classList.add('on');gsap.to(o,{v:n,duration:1.8,ease:'power3.out',onUpdate:()=>{b.textContent=fmt(o.v)}})}})});
-gsap.from('.trow',{opacity:0,y:40,duration:1,stagger:.08,ease:'power3.out',scrollTrigger:{trigger:'.tbl',start:'top 85%'}});
-
-/* headings rise */
-$$('.state,.ledger h2,.whead h2,.cta .q').forEach(h=>gsap.from(h,{y:60,opacity:0,duration:1.2,ease:'power3.out',scrollTrigger:{trigger:h,start:'top 88%'}}));
-$$('.sv').forEach((s,i)=>{gsap.from(s,{y:80,opacity:0,duration:1.2,delay:i*.12,ease:'power3.out',scrollTrigger:{trigger:s,start:'top 88%'}});gsap.fromTo(s.querySelector('.big'),{yPercent:30},{yPercent:-20,ease:'none',scrollTrigger:{trigger:s,start:'top bottom',end:'bottom top',scrub:true}})});
-
-/* process lines fill */
-$$('.prow').forEach(r=>{gsap.fromTo(r,{'--p':0},{'--p':1,ease:'none',scrollTrigger:{trigger:r,start:'top 85%',end:'top 45%',scrub:true}});gsap.from(r.children,{y:40,opacity:0,duration:1,stagger:.08,ease:'power3.out',scrollTrigger:{trigger:r,start:'top 88%'}})});
-
-/* CTA letters bounce in */
-$$('[data-split]').forEach(sp=>{const t=sp.textContent;sp.textContent='';sp.setAttribute('aria-label',t);Array.from(t).forEach(ch=>{const s=document.createElement('span');s.setAttribute('aria-hidden','true');if(ch===' '){s.className='sp'}else{s.className='c';s.textContent=ch}sp.appendChild(s)})});
-const bounceIn=()=>$$('.bounce [data-split]').forEach(sp=>{if(!sp.offsetParent)return;gsap.fromTo(sp.querySelectorAll('.c'),{yPercent:120,rotate:-12,opacity:0},{yPercent:0,rotate:0,opacity:1,duration:1.1,ease:'elastic.out(1,.55)',stagger:.035,overwrite:true})});
-ScrollTrigger.create({trigger:'.bounce',start:'top 85%',onEnter:bounceIn,onEnterBack:bounceIn});
-document.addEventListener('dn:lang',()=>{ScrollTrigger.refresh()});
-$$('.bounce .c').forEach(c=>c.addEventListener('pointerenter',()=>gsap.fromTo(c,{yPercent:0},{yPercent:-25,duration:.25,yoyo:true,repeat:1,ease:'power2.out'})));
 
 /* work: pinned horizontal track */
 const sec=$('#work'),grid=$('#grid');
@@ -560,18 +556,43 @@ const dist=()=>Math.max(0,grid.scrollWidth-H.clientWidth);
 const pd2=n=>String(n).padStart(2,'0');
 const upd=()=>{const cs=[...grid.children],W=innerWidth,cx=W/2;if(!cs.length)return;
  const ds=cs.map(c=>{const r=c.getBoundingClientRect();return(r.left+r.width/2-cx)/W});let best=0;
- ds.forEach((d,i)=>{if(Math.abs(d)<Math.abs(ds[best]))best=i;const a=Math.min(Math.abs(d),1);cs[i].style.setProperty('--s',(1-a*.14).toFixed(3));cs[i].style.setProperty('--px',(-d*50).toFixed(1)+'px');cs[i].style.opacity=(1-a*.6).toFixed(3)});
+ ds.forEach((d,i)=>{if(Math.abs(d)<Math.abs(ds[best]))best=i;const a=Math.min(Math.abs(d),1);cs[i].style.setProperty('--s',(1-a*.14).toFixed(3));cs[i].style.setProperty('--px',(-d*50).toFixed(1)+'px');cs[i].style.opacity=(cs[i]===document.activeElement?1:(1-a*.6)).toFixed(3)});
  hzn.textContent=pd2(best+1);hzt.textContent=pd2(cs.length)};
 const hz=gsap.to(grid,{x:()=>-dist(),ease:'none',onUpdate:upd,scrollTrigger:{trigger:sec,start:'top top',end:()=>'+='+Math.max(dist(),1),pin:true,scrub:.8,invalidateOnRefresh:true,anticipatePin:1,snap:{snapTo:v=>{const n=grid.children.length;return n>1?Math.round(v*(n-1))/(n-1):v},duration:{min:.25,max:.7},delay:.08,inertia:false,ease:'power2.inOut'},onUpdate:s=>{barI.style.transform='scaleX('+s.progress.toFixed(4)+')'}}});
 ScrollTrigger.addEventListener('refresh',upd);
-document.addEventListener('dn:draw',()=>{const st=hz.scrollTrigger,y=st?st.scroll():0,inside=st&&y>=st.start-2&&y<=st.end+2;ScrollTrigger.refresh();if(inside){if(lenis)lenis.scrollTo(st.start,{immediate:true,force:true});else scrollTo(0,st.start)}upd()});
+grid.addEventListener('focusin',e=>{const c=e.target.closest('.card');if(!c)return;const i=[...grid.children].indexOf(c),n=grid.children.length,st=hz.scrollTrigger;const y=st.start+(st.end-st.start)*(n>1?i/(n-1):0);if(lenis)lenis.scrollTo(y,{immediate:true});else scrollTo(0,y)});
+document.addEventListener('dn:draw',e=>{const st=hz.scrollTrigger,y=st?st.scroll():0,inside=st&&y>=st.start-2&&y<=st.end+2,pr=st?st.progress:0;ScrollTrigger.refresh();if(inside){const to=e.detail==='filter'?st.start:st.start+pr*(st.end-st.start);if(lenis)lenis.scrollTo(to,{immediate:true,force:true});else scrollTo(0,to)}upd()});
 upd();
+
+/* brand rows slide opposite ways */
+$$('.rows div').forEach(r=>{const d=+r.dataset.dir;gsap.fromTo(r,{xPercent:d<0?0:-30},{xPercent:d<0?-30:0,ease:'none',scrollTrigger:{trigger:r,start:'top bottom',end:'bottom top',scrub:true}})});
+gsap.from('.wall span',{opacity:0,y:30,duration:.9,stagger:{amount:.6,from:'random'},ease:'power3.out',scrollTrigger:{trigger:'.wall',start:'top 85%'}});
+
+/* ledger rows count up */
+$$('.trow').forEach(r=>{const b=r.querySelector('b'),n=+b.dataset.n,pre=b.dataset.pre||'',suf=b.dataset.suf||'',pd=+b.dataset.pad||0,o={v:0};
+ const fmt=v=>pre+(pd?String(Math.round(v)).padStart(pd,'0'):Math.round(v))+suf;b.setAttribute('aria-label',fmt(n));
+ ScrollTrigger.create({trigger:r,start:'top 90%',once:true,onEnter:()=>{r.classList.add('on');b.textContent=fmt(0);gsap.to(o,{v:n,duration:1.8,ease:'power3.out',onUpdate:()=>{b.textContent=fmt(o.v)}})}})});
+gsap.from('.trow',{opacity:0,y:40,duration:1,stagger:.08,ease:'power3.out',scrollTrigger:{trigger:'.tbl',start:'top 85%'}});
+
+/* headings rise */
+$$('.state,.ledger h2,.whead h2,.cta .q').forEach(h=>gsap.from(h,{y:60,opacity:0,duration:1.2,ease:'power3.out',scrollTrigger:{trigger:h,start:'top 88%'}}));
+$$('.sv').forEach((s,i)=>{gsap.from(s,{y:80,opacity:0,duration:1.2,delay:i*.12,ease:'power3.out',scrollTrigger:{trigger:s,start:'top 88%'}});gsap.fromTo(s.querySelector('.big'),{yPercent:30},{yPercent:-20,ease:'none',scrollTrigger:{trigger:s,start:'top bottom',end:'bottom top',scrub:true}})});
+
+/* process lines fill */
+$$('.prow').forEach(r=>{gsap.fromTo(r,{'--p':0},{'--p':1,ease:'none',scrollTrigger:{trigger:r,start:'top 85%',end:'top 45%',scrub:true}});gsap.from(r.children,{y:40,opacity:0,duration:1,stagger:.08,ease:'power3.out',scrollTrigger:{trigger:r,start:'top 88%'}})});
+
+/* CTA letters bounce in */
+$$('[data-split]').forEach(sp=>{const t=sp.textContent;sp.textContent='';const sr=document.createElement('span');sr.className='sr';sr.textContent=t;sp.appendChild(sr);t.split(' ').forEach((wd,wi)=>{if(wi){const g=document.createElement('span');g.className='sp';g.setAttribute('aria-hidden','true');sp.appendChild(g)}const wrap=document.createElement('span');wrap.setAttribute('aria-hidden','true');wrap.style.cssText='display:inline-block;white-space:nowrap';Array.from(wd).forEach(ch=>{const s=document.createElement('span');s.className='c';s.textContent=ch;wrap.appendChild(s)});sp.appendChild(wrap)})});
+const bounceIn=()=>$$('.bounce [data-split]').forEach(sp=>{if(!sp.offsetParent)return;gsap.fromTo(sp.querySelectorAll('.c'),{yPercent:120,rotate:-12,opacity:0},{yPercent:0,rotate:0,opacity:1,duration:1.1,ease:'elastic.out(1,.55)',stagger:.035,overwrite:true})});
+ScrollTrigger.create({trigger:'.bounce',start:'top 85%',onEnter:bounceIn,onEnterBack:bounceIn});
+
+$$('.bounce .c').forEach(c=>c.addEventListener('pointerenter',()=>gsap.fromTo(c,{yPercent:0},{yPercent:-25,duration:.25,yoyo:true,repeat:1,ease:'power2.out'})));
 
 /* magnetic pills */
 if(matchMedia('(hover:hover) and (pointer:fine)').matches)$$('.pill,.btn').forEach(el=>{const xt=gsap.quickTo(el,'x',{duration:.6,ease:'elastic.out(1,.5)'}),yt=gsap.quickTo(el,'y',{duration:.6,ease:'elastic.out(1,.5)'});el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();xt((e.clientX-r.left-r.width/2)*.25);yt((e.clientY-r.top-r.height/2)*.3)});el.addEventListener('pointerleave',()=>{xt(0);yt(0)})});
 
-const dlg=$('#dlg');new MutationObserver(()=>{if(lenis)dlg.open?lenis.stop():lenis.start()}).observe(dlg,{attributes:true,attributeFilter:['open']});
-addEventListener('load',()=>ScrollTrigger.refresh());
+const dlg=$('#dlg');new MutationObserver(()=>{G.idle=dlg.open;if(lenis)dlg.open?lenis.stop():lenis.start()}).observe(dlg,{attributes:true,attributeFilter:['open']});
+addEventListener('load',()=>{ScrollTrigger.sort();ScrollTrigger.refresh();if(location.hash&&location.hash.length>1){const el=document.querySelector(location.hash);if(el){if(lenis)lenis.scrollTo(el,{immediate:true});else el.scrollIntoView()}}});
 if(document.fonts)document.fonts.ready.then(()=>ScrollTrigger.refresh());
 })();
 </script>
@@ -585,7 +606,7 @@ try{renderer=new THREE.WebGLRenderer({antialias:false,alpha:true,powerPreference
 if(renderer){
 document.documentElement.classList.add('webgl');
 const mobile=matchMedia('(max-width:760px)').matches;
-const PR=Math.min(devicePixelRatio||1,mobile?1.5:2);
+const PR=Math.min(devicePixelRatio||1,mobile?1.25:2);const coarse=matchMedia('(pointer:coarse)').matches;
 renderer.setPixelRatio(PR);host.appendChild(renderer.domElement);
 const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(42,1,.1,100);
 const N=mobile?7000:16000;
@@ -649,14 +670,17 @@ void main(){
 const pts3=new THREE.Points(geo,mat);scene.add(pts3);
 
 let W=0,Hh=0,baseZ=6;
-const size=()=>{W=innerWidth;Hh=innerHeight;renderer.setSize(W,Hh,false);cam.aspect=W/Hh;cam.updateProjectionMatrix();baseZ=6/Math.min(1,cam.aspect/.72)};
-size();addEventListener('resize',size);
+let frame=()=>{};
+const size=(force)=>{const nw=innerWidth,nh=innerHeight;if(force!==true&&coarse&&nw===W&&Math.abs(nh-Hh)<160)return;W=nw;Hh=nh;renderer.setSize(W,Hh,false);cam.aspect=W/Hh;cam.updateProjectionMatrix();baseZ=6/Math.min(1,cam.aspect/.72);if(RM)frame()};
+size(true);addEventListener('resize',size);
 const G=window.DNGL;let mx=0,my=0,cm=0,t0=performance.now();
 const ray=new THREE.Vector3();
-const frame=()=>{
- const t=(performance.now()-t0)/1000;U.uT.value=t;
+let last=0;
+frame=()=>{
+ const now=performance.now();if(G.idle)return;if(mobile&&now-last<30)return;last=now;
+ const t=(now-t0)/1000;U.uT.value=t;
  cm+=(G.morph-cm)*.08;U.uMorph.value=cm;
- mx+=(G.mx-mx)*.05;my+=(G.my-my)*.05;
+ const tx=Math.abs(G.mx)>2?0:G.mx,ty=Math.abs(G.my)>2?0:G.my;mx+=(tx-mx)*.05;my+=(ty-my)*.05;
  const z=baseZ-cm*1.6-G.page*1.2;
  cam.position.set(mx*.35,my*.25+cm*.25,z);cam.lookAt(0,.55+cm*.25,0);
  pts3.rotation.y=G.page*1.4;
@@ -665,7 +689,7 @@ const frame=()=>{
  ray.set(G.mx,G.my,.5).unproject(cam).sub(cam.position).normalize();const k=-cam.position.z/ray.z;U.uMouse.value.set(cam.position.x+ray.x*k,cam.position.y+ray.y*k);
  renderer.render(scene,cam);
 };
-if(RM){frame()}else renderer.setAnimationLoop(frame);
+if(RM){size(true)}else renderer.setAnimationLoop(frame);
 document.addEventListener('visibilitychange',()=>{if(RM)return;renderer.setAnimationLoop(document.hidden?null:frame)});
 }
 </script>
