@@ -69,7 +69,7 @@ nav .wrap{display:flex;align-items:center;gap:28px;height:52px}
 .bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:56px}
 .tile{background:var(--tile);border-radius:28px;padding:clamp(26px,3vw,40px);position:relative;overflow:hidden}
 .tile.s2{grid-column:span 2}
-.tile .big{display:block;font-size:clamp(52px,7vw,88px);font-weight:700;letter-spacing:-.05em;line-height:1;white-space:nowrap}
+.tile .big{display:block;font-size:clamp(52px,6.4vw,84px);font-weight:700;letter-spacing:-.05em;line-height:1;white-space:nowrap}
 .tile p{color:var(--mute);margin:12px 0 0;font-size:17px}
 .tile .glow{position:absolute;inset:auto -20% -60% auto;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(227,194,122,.28),transparent 65%);pointer-events:none}
 /* work */
@@ -134,8 +134,73 @@ dialog::backdrop{background:rgba(0,0,0,.82);backdrop-filter:blur(10px)}
 .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .dbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 4px;flex-wrap:wrap}
 .x{background:#1d1d1f;color:#fff;border:0;border-radius:99px;min-height:40px;padding:0 18px;font-weight:500;font-size:15px;font-family:inherit;cursor:pointer}
+/* ===== motion layer (GSAP + Lenis) — chỉ bật khi JS thêm class .mo vào <html> ===== */
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-stopped{overflow:clip}
+.lenis [data-lenis-prevent]{overscroll-behavior:contain}
+html.mo{scroll-behavior:auto}
+.gt{background:linear-gradient(100deg,#b98d3f 0%,#f3dca0 16%,#fff4d6 28%,#e9c97f 42%,#b98d3f 56%,#e9c97f 78%,#b98d3f 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;animation:shine 8s linear infinite}
+@keyframes shine{from{background-position:0 0}to{background-position:200% 0}}
+.prog{position:fixed;left:0;top:0;height:2px;width:100%;background:var(--gold);transform-origin:0 50%;transform:scaleX(0);z-index:40;pointer-events:none}
+nav{transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+nav.hide{transform:translateY(-100%)}
+.intro{position:fixed;inset:0;z-index:100;background:#000;display:grid;place-items:center}
+.intro svg{width:min(30vw,150px);height:min(30vw,150px)}
+/* manifesto */
+.mf{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:0}
+.mf p{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",Inter,system-ui,sans-serif;font-size:clamp(34px,5.6vw,76px);font-weight:700;letter-spacing:-.04em;line-height:1.08;margin:0 auto;max-width:17ch;text-wrap:balance;text-align:center}
+.mf em{font-style:normal;color:var(--g2)}
+.mo .mf .w{opacity:.14}
+.mf .w.g{color:#e9c97f}
+/* marquee */
+.mq{margin-top:44px;display:grid;gap:12px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.mq .row{display:flex;width:max-content;will-change:transform}
+.mq span{font-size:clamp(22px,2.6vw,32px);font-weight:600;color:#6e6e73;letter-spacing:-.02em;white-space:nowrap;padding:0 clamp(18px,2.4vw,32px);transition:color .3s}
+.mq span::after{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--g3);margin-left:clamp(36px,4.8vw,64px);vertical-align:middle;opacity:.6}
+.mq span:hover{color:var(--g1)}
+/* horizontal work */
+#work.hz{--cw:min(78vw,430px,calc((100svh - 360px)*.8));height:100vh;height:100svh;padding:76px 0 22px;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+#work.hz>.wrap{width:100%}
+#work.hz .grid{display:flex;gap:clamp(12px,1.6vw,20px);width:max-content;min-width:100%;justify-content:center;padding:0 calc((100vw - var(--cw))/2);margin-top:26px;will-change:transform}
+#work.hz .card{flex:none;width:var(--cw);aspect-ratio:4/5;transform:scale(var(--s,1));transition:none}
+#work.hz .card .bg{transform:translateX(var(--px,0px)) scale(1.16)}
+#work.hz .card:hover .bg{transform:translateX(var(--px,0px)) scale(1.22)}
+#work.hz .filters{flex-wrap:nowrap;overflow-x:auto;justify-content:safe center;scrollbar-width:none;padding:0 2px 2px}
+#work.hz .filters::-webkit-scrollbar{display:none}
+#work.hz .filters button{flex:none}
+.hzbar{display:flex;align-items:center;gap:14px;justify-content:center;margin-top:20px;color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums;letter-spacing:.04em}
+.hzbar b{display:block;width:min(240px,40vw);height:2px;background:#2a2a2c;border-radius:2px;overflow:hidden}
+.hzbar i{display:block;height:100%;background:var(--gold);transform-origin:0 50%;transform:scaleX(0)}
+@media(max-width:760px),(max-height:820px){#work.hz .sub{display:none}}
+/* process line */
+.pline{display:none}
+.mo .pline{display:block;height:2px;background:#232325;border-radius:2px;margin-top:56px;overflow:hidden}
+.pline i{display:block;height:100%;background:var(--gold);transform-origin:0 50%;transform:scaleX(0)}
+.mo .pline+.steps{margin-top:22px}
+@media(max-width:980px){.mo .pline{display:none}.mo .pline+.steps{margin-top:56px}}
+.step{position:relative;overflow:hidden}
+.mo .step{transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1),box-shadow .6s}
+.mo .step::before{transition:background .5s,color .5s}
+.mo .step.on{box-shadow:inset 0 0 0 1px rgba(227,194,122,.28)}
+.mo .step.on::before{background:var(--gold);color:#1a1307}
+/* spotlight hover */
+.tile::after,.step::after{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(227,194,122,.11),transparent 60%);opacity:0;transition:opacity .4s;pointer-events:none}
+.tile:hover::after,.step:hover::after{opacity:1}
+/* custom cursor (chỉ máy có chuột) */
+html.cc,html.cc a,html.cc button,html.cc label{cursor:none}
+html.cc input,html.cc textarea,html.cc select{cursor:auto}
+html.cc .btn{transition:filter .2s}
+.cur{position:fixed;left:0;top:0;z-index:90;pointer-events:none;width:36px;height:36px;margin:-18px 0 0 -18px;border-radius:50%;border:1px solid rgba(227,194,122,.75);display:grid;place-items:center;transition:width .35s,height .35s,margin .35s,background .35s,border-color .35s,opacity .3s}
+.cur span{font-size:13px;font-weight:600;color:#1a1307;opacity:0;transition:opacity .2s}
+.cur.hov{width:60px;height:60px;margin:-30px 0 0 -30px;background:rgba(227,194,122,.12)}
+.cur.play{width:86px;height:86px;margin:-43px 0 0 -43px;background:#e3c27a;border-color:transparent}
+.cur.play span{opacity:1}
+.cur.off,.dot.off{opacity:0}
+.dot{position:fixed;left:0;top:0;z-index:91;width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:50%;background:var(--g1);pointer-events:none;transition:opacity .3s}
+@media(prefers-reduced-motion:reduce){.gt{animation:none}}
 footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--mute);font-size:12px}
 footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+@media(min-width:521px){.tile:not(.s2) .big{font-size:clamp(46px,5.2vw,74px)}}
 @media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.bento{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.links{display:none}.lang{margin-left:auto}.svc,.brief{grid-template-columns:minmax(0,1fr)}.svc .tile{min-height:0}form{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.grid,.steps{grid-template-columns:minmax(0,1fr)}.bento{grid-template-columns:minmax(0,1fr)}.tile.s2{grid-column:auto}.card{aspect-ratio:4/4.4}}
@@ -146,8 +211,8 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;
   <defs>
     <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff4d6"/><stop offset=".45" stop-color="#e3c27a"/><stop offset="1" stop-color="#9c7533"/></linearGradient>
     <symbol id="mark" viewBox="0 0 100 100">
-      <path d="M14 18h22c19 0 32 13 32 32s-13 32-32 32H14z" fill="none" stroke="url(#g)" stroke-width="9"/>
-      <path d="M50 82V18l36 64V18" fill="none" stroke="url(#g)" stroke-width="9" stroke-linejoin="bevel"/>
+      <path d="M14 18h22c19 0 32 13 32 32s-13 32-32 32H14z" fill="none" stroke="url(#g)" stroke-width="9" pathLength="1"/>
+      <path d="M50 82V18l36 64V18" fill="none" stroke="url(#g)" stroke-width="9" stroke-linejoin="bevel" pathLength="1"/>
     </symbol>
   </defs>
 </svg>
@@ -198,6 +263,12 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;
     </svg>
   </div>
 </header>
+
+<section class="mf" aria-label="Manifesto">
+  <div class="wrap">
+    <p><span lang="vi">Một buổi quay. Bảy video. Từng khung hình được làm <em>đến cùng</em> — để thương hiệu của bạn được nhớ.</span><span lang="en">One shoot. Seven videos. Every frame taken <em>all the way</em> — so your brand is remembered.</span></p>
+  </div>
+</section>
 
 <section aria-labelledby="t-cl" class="center">
   <div class="wrap">
@@ -266,6 +337,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;
 <section id="process" aria-labelledby="t-proc" class="center" style="background:#050505">
   <div class="wrap">
     <h2 id="t-proc" class="rv"><span lang="vi">Từ brief<br>đến khung hình cuối.</span><span lang="en">From brief<br>to final frame.</span></h2>
+    <div class="pline" aria-hidden="true"><i></i></div>
     <div class="steps" style="text-align:left">
       <div class="step rv"><h3><span lang="vi">Nhận brief</span><span lang="en">Brief</span></h3><p><span lang="vi">Sản phẩm, khách hàng, mục tiêu, guideline.</span><span lang="en">Product, audience, goals, guidelines.</span></p></div>
       <div class="step rv"><h3><span lang="vi">Kịch bản</span><span lang="en">Script</span></h3><p><span lang="vi">Ý tưởng, hook, shot list để bạn duyệt.</span><span lang="en">Ideas, hooks, shot list for approval.</span></p></div>
@@ -309,7 +381,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;
         <div class="f full"><button class="btn solid" type="submit"><span lang="vi">Tạo brief</span><span lang="en">Create brief</span></button></div>
         <div class="result" id="result" hidden>
           <strong class="gt"><span lang="vi">Brief đã sẵn sàng. Chọn cách gửi:</span><span lang="en">Your brief is ready. Choose how to send it:</span></strong>
-          <pre id="out"></pre>
+          <pre id="out" data-lenis-prevent></pre>
           <div class="row">
             <a class="btn solid" id="send-mail" href="#"><span lang="vi">Gửi qua email</span><span lang="en">Send by email</span></a>
             <button class="btn link" type="button" id="send-zalo"><span lang="vi">Chép &amp; mở Zalo</span><span lang="en">Copy &amp; open Zalo</span></button>
@@ -328,7 +400,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;
   </div>
 </footer>
 
-<dialog id="dlg" aria-label="Video">
+<dialog id="dlg" aria-label="Video" data-lenis-prevent>
   <div class="player" id="player"></div>
   <div class="dbar"><strong id="dt"></strong><span><a class="btn link" id="dopen" href="#" target="_blank" rel="noopener"><span lang="vi">Mở trên Drive</span><span lang="en">Open in Drive</span></a> <button class="x" type="button" id="dclose"><span lang="vi">Đóng</span><span lang="en">Close</span></button></span></div>
 </dialog>
@@ -358,6 +430,7 @@ function draw(){
   '<span class="bg" style="background-image:'+(w.id?"url('https://drive.google.com/thumbnail?id="+esc(w.id)+"&sz=w900'),":'')+'radial-gradient(120% 90% at 70% 10%,hsl('+w.h+' 40% 26%),#0b0b0c 70%)"></span>'+
   '<span class="sh"></span><span class="pl">'+tri+'</span>'+
   '<small>'+esc(w.b)+'</small><h3>'+esc(w.t[lang])+'</h3><p>'+esc(w.y)+'</p></button>').join('');
+ document.dispatchEvent(new Event('dn:draw'));
 }
 $('grid').addEventListener('click',e=>{
  const c=e.target.closest('.card');if(!c)return;const w=work[+c.dataset.i];
@@ -376,9 +449,8 @@ function setLang(l){lang=l;document.documentElement.dataset.lang=l;document.docu
 document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
 setLang(lang);
 // scroll reveal
-const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12}):null;
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.filter(x=>x.isIntersecting).forEach((x,i)=>{x.target.style.transitionDelay=(i*.09)+'s';x.target.classList.add('in');io.unobserve(x.target);setTimeout(()=>{x.target.style.transitionDelay=''},1600)}),{threshold:.12}):null;
 document.querySelectorAll('.rv').forEach(el=>io?io.observe(el):el.classList.add('in'));
-setTimeout(()=>document.querySelectorAll('.rv').forEach(el=>el.classList.add('in')),4000);
 // brief
 const T={vi:{need:'Vui lòng điền thương hiệu, người liên hệ, email hợp lệ, loại video và mô tả.',copied:'Đã chép brief. Dán vào khung chat Zalo vừa mở.',nocopy:'Không chép tự động được — hãy bôi đen nội dung brief và chép thủ công.'},en:{need:'Please fill in brand, contact, a valid email, video type and description.',copied:'Brief copied. Paste it into the Zalo chat that just opened.',nocopy:"Couldn't copy automatically — select the brief and copy it manually."}};
 let text='';
@@ -392,7 +464,7 @@ $('form').addEventListener('submit',e=>{
  text=['BRIEF DỰ ÁN — DN PRODUCTION','Thương hiệu: '+$('b-co').value.trim(),'Liên hệ: '+$('b-name').value.trim()+' · '+mail+($('b-phone').value?' · '+$('b-phone').value.trim():''),'Loại video: '+types.join(', '),'Số lượng: '+$('b-qty').value,'Ngân sách: '+(b==='?'?'chưa xác định':b),'Bàn giao: '+($('b-date').value||'linh hoạt'),'Nguồn: '+$('b-src').value,'Tham khảo: '+($('b-ref').value||'—'),'','Mô tả:',$('b-msg').value.trim()].join(String.fromCharCode(10));
  $('out').textContent=text;
  $('send-mail').href='mailto:diennguyen@dn-production.com?subject='+encodeURIComponent('Brief dự án — '+$('b-co').value.trim())+'&body='+encodeURIComponent(text);
- $('result').hidden=false;$('result').scrollIntoView({behavior:'smooth',block:'nearest'});
+ $('result').hidden=false;if(window.dnLenis)window.dnLenis.scrollTo($('result'),{offset:-120});else $('result').scrollIntoView({behavior:'smooth',block:'nearest'});
  try{localStorage.removeItem('dn-draft')}catch(e){}
 });
 $('send-zalo').addEventListener('click',async()=>{
@@ -403,6 +475,153 @@ const fields=['b-co','b-name','b-mail','b-phone','b-msg','b-ref'];
 try{const d=JSON.parse(localStorage.getItem('dn-draft')||'{}');fields.forEach(f=>{if(d[f])$(f).value=d[f]})}catch(e){}
 $('form').addEventListener('input',()=>{try{const d={};fields.forEach(f=>d[f]=$(f).value);localStorage.setItem('dn-draft',JSON.stringify(d))}catch(e){}});
 }
+</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.30/dist/lenis.min.js"></script>
+<script>
+/* Motion layer: cuộn mượt + mọi thứ biến đổi theo cuộn. Nếu thư viện không tải được hoặc người xem tắt chuyển động, web vẫn chạy như bản cũ. */
+(()=>{
+if(!window.gsap||!window.ScrollTrigger||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+gsap.registerPlugin(ScrollTrigger);
+ScrollTrigger.config({ignoreMobileResize:true});
+const H=document.documentElement,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+H.classList.add('mo');
+const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+
+/* 1. Cuộn quán tính (Lenis) đồng bộ với ScrollTrigger */
+let lenis=null;
+if(window.Lenis){
+ lenis=new Lenis({lerp:.085,smoothWheel:true});
+ window.dnLenis=lenis;
+ lenis.on('scroll',ScrollTrigger.update);
+ gsap.ticker.add(t=>lenis.raf(t*1000));
+ gsap.ticker.lagSmoothing(0);
+}
+$$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+ const id=a.getAttribute('href')||'';if(!id.startsWith('#')||id.length<2)return;const el=id==='#top'?0:document.querySelector(id);if(el===null)return;
+ e.preventDefault();
+ if(lenis)lenis.scrollTo(el,{duration:1.6,easing:t=>1-Math.pow(1-t,4)});else (el===0?window.scrollTo({top:0,behavior:'smooth'}):el.scrollIntoView({behavior:'smooth'}));
+}));
+
+/* thanh tiến trình + menu ẩn khi kéo xuống, hiện khi kéo lên */
+const prog=document.createElement('div');prog.className='prog';document.body.appendChild(prog);
+gsap.to(prog,{scaleX:1,ease:'none',scrollTrigger:{start:0,end:'max',scrub:.3}});
+const nav=$('nav');let lastY=0;
+ScrollTrigger.create({start:0,end:'max',onUpdate:self=>{const y=self.scroll();nav.classList.toggle('hide',y>lastY&&y>240);lastY=y}});
+
+/* 2. Intro: logo DN tự vẽ nét rồi màn đen kéo lên (chỉ lần đầu mỗi phiên) */
+const heroIn=gsap.timeline({paused:true});
+heroIn.from('.hero .eyebrow',{y:24,opacity:0,duration:.9,ease:'power3.out'})
+ .from('.hero h1',{y:70,opacity:0,filter:'blur(14px)',duration:1.3,ease:'power4.out'},'-=.65')
+ .from('.hero .sub',{y:30,opacity:0,duration:1,ease:'power3.out'},'-=.95')
+ .from('.hero .cta>*',{y:24,opacity:0,duration:.9,stagger:.1,ease:'power3.out'},'-=.8')
+ .from('.stage',{y:80,opacity:0,duration:1.6,ease:'power3.out'},'-=1.1')
+ .fromTo('#mark path',{strokeDasharray:1,strokeDashoffset:1},{strokeDashoffset:0,duration:1.8,stagger:.15,ease:'power2.inOut'},'<');
+let seen=false;try{seen=sessionStorage.getItem('dn-intro')==='1';sessionStorage.setItem('dn-intro','1')}catch(e){}
+if(!seen&&scrollY<50){
+ const ov=document.createElement('div');ov.className='intro';ov.setAttribute('aria-hidden','true');
+ ov.innerHTML='<svg viewBox="0 0 100 100"><path d="M14 18h22c19 0 32 13 32 32s-13 32-32 32H14z" fill="none" stroke="url(#g)" stroke-width="7" pathLength="1"/><path d="M50 82V18l36 64V18" fill="none" stroke="url(#g)" stroke-width="7" stroke-linejoin="bevel" pathLength="1"/></svg>';
+ document.body.appendChild(ov);if(lenis)lenis.stop();
+ gsap.timeline({onComplete:()=>{ov.remove();if(lenis)lenis.start()}})
+  .fromTo(ov.querySelectorAll('path'),{strokeDasharray:1,strokeDashoffset:1},{strokeDashoffset:0,duration:1.1,stagger:.18,ease:'power2.inOut'})
+  .to(ov.querySelector('svg'),{scale:1.15,opacity:0,duration:.5,ease:'power2.in'},'+=.1')
+  .fromTo(ov,{clipPath:'inset(0% 0% 0% 0%)'},{clipPath:'inset(0% 0% 100% 0%)',duration:.9,ease:'power4.inOut'},'-=.15')
+  .add(()=>heroIn.play(),'-=.55');
+}else heroIn.play();
+
+/* hero: kéo xuống thì chữ trôi lên mờ dần, logo phóng to */
+gsap.timeline({scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}})
+ .to('.hero .wrap',{yPercent:-40,opacity:0,ease:'none'},0)
+ .to('.stage',{scale:1.3,yPercent:-14,ease:'none'},0);
+
+/* 3. Manifesto: ghim màn hình, chữ sáng dần từng từ theo cuộn */
+const split=el=>{const out=[];[...el.childNodes].forEach(n=>{const g=n.nodeType===1,f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(t=>{if(!t)return;if(/^\s+$/.test(t)){f.appendChild(document.createTextNode(t));return}const w=document.createElement('span');w.className='w'+(g?' g':'');w.textContent=t;f.appendChild(w);out.push(w)});el.replaceChild(f,n)});return out};
+const mfTl=gsap.timeline({scrollTrigger:{trigger:'.mf',start:'top top',end:'+=130%',pin:true,scrub:.6}});
+$$('.mf p>[lang]').forEach(sp=>mfTl.to(split(sp),{opacity:1,duration:.25,stagger:{amount:.75},ease:'none'},0));
+
+/* 4. Logo khách hàng chạy 2 hàng ngược chiều, kéo nhanh thì chạy nhanh */
+const cl=$('#clients');
+if(cl){
+ const names=[...cl.children].map(s=>s.textContent);const row=arr=>{const r=document.createElement('div');r.className='row';r.innerHTML=arr.concat(arr).map(n=>'<span>'+n.replace(/[&<>]/g,'')+'</span>').join('');return r};
+ cl.className='mq rv in';cl.innerHTML='';const r1=row(names),r2=row(names.slice().reverse());cl.append(r1,r2);
+ const t1=gsap.to(r1,{xPercent:-50,duration:42,ease:'none',repeat:-1}),t2=gsap.fromTo(r2,{xPercent:-50},{xPercent:0,duration:46,ease:'none',repeat:-1});
+ let boost=1,cur=1;
+ ScrollTrigger.create({trigger:cl,start:'top bottom',end:'bottom top',onUpdate:s=>{boost=1+Math.min(Math.abs(s.getVelocity())/250,6)}});
+ gsap.ticker.add(()=>{cur+=(boost-cur)*.08;boost+=(1-boost)*.04;t1.timeScale(cur);t2.timeScale(cur)});
+}
+
+/* số liệu đếm dần lên */
+$$('.tile .big').forEach(el=>{
+ const m=el.textContent.trim().match(/^(\d+)([^→]*)$/);if(!m)return;
+ const n=+m[1],suf=m[2],o={v:0};el.textContent='0'+suf;
+ ScrollTrigger.create({trigger:el,start:'top 92%',once:true,onEnter:()=>gsap.to(o,{v:n,duration:1.8,ease:'power3.out',onUpdate:()=>{el.textContent=Math.round(o.v)+suf}})});
+});
+/* ánh vàng trong các khối trôi theo cuộn */
+$$('.tile .glow').forEach(g=>gsap.fromTo(g,{yPercent:30},{yPercent:-40,ease:'none',scrollTrigger:{trigger:g.parentElement,start:'top bottom',end:'bottom top',scrub:true}}));
+
+/* 5. Dự án: ghim lại, cuộn dọc mà thẻ trượt ngang */
+const sec=$('#work'),grid=$('#grid');
+const bar=document.createElement('div');bar.className='hzbar';bar.setAttribute('aria-hidden','true');bar.innerHTML='<span id="hzn">01</span><b><i></i></b><span id="hzt">01</span>';
+sec.classList.add('hz');sec.appendChild(grid);sec.appendChild(bar);
+const barI=bar.querySelector('i'),hzn=bar.querySelector('#hzn'),hzt=bar.querySelector('#hzt');
+const dist=()=>Math.max(0,grid.scrollWidth-H.clientWidth);
+const pad=n=>String(n).padStart(2,'0');
+const upd=()=>{
+ const cs=[...grid.children],W=innerWidth,cx=W/2;if(!cs.length)return;
+ const ds=cs.map(c=>{const r=c.getBoundingClientRect();return(r.left+r.width/2-cx)/W});
+ let best=0;ds.forEach((d,i)=>{if(Math.abs(d)<Math.abs(ds[best]))best=i;const a=Math.min(Math.abs(d),1);cs[i].style.setProperty('--s',(1-a*.13).toFixed(3));cs[i].style.setProperty('--px',(-d*46).toFixed(1)+'px');cs[i].style.opacity=(1-a*.55).toFixed(3)});
+ hzn.textContent=pad(best+1);hzt.textContent=pad(cs.length);
+};
+const hz=gsap.to(grid,{x:()=>-dist(),ease:'none',onUpdate:()=>upd(),scrollTrigger:{trigger:sec,start:'top top',end:()=>'+='+Math.max(dist(),1),pin:true,scrub:.8,invalidateOnRefresh:true,anticipatePin:1,snap:{snapTo:v=>{const n=grid.children.length;return n>1?Math.round(v*(n-1))/(n-1):v},duration:{min:.25,max:.7},delay:.08,inertia:false,ease:'power2.inOut'},onUpdate:s=>{barI.style.transform='scaleX('+s.progress.toFixed(4)+')';upd()}}});
+ScrollTrigger.addEventListener('refresh',upd);
+document.addEventListener('dn:draw',()=>{const st=hz.scrollTrigger,y=st?st.scroll():0,inside=st&&y>=st.start-2&&y<=st.end+2;ScrollTrigger.refresh();if(inside){if(lenis)lenis.scrollTo(st.start,{immediate:true,force:true});else scrollTo(0,st.start)}upd()});
+upd();
+
+/* 6. Quy trình: đường vàng chạy qua, từng bước sáng lên */
+const steps=$$('.step');
+gsap.matchMedia().add({d:'(min-width:981px)',m:'(max-width:980px)'},ctx=>{
+ if(ctx.conditions.d){
+  gsap.fromTo('.pline i',{scaleX:0},{scaleX:1,ease:'none',scrollTrigger:{trigger:'.steps',start:'top 82%',end:'bottom 40%',scrub:.5,onUpdate:s=>steps.forEach((el,i)=>el.classList.toggle('on',s.progress>=(i/(steps.length-1))*.96+.02))}});
+ }else{
+  steps.forEach(el=>ScrollTrigger.create({trigger:el,start:'top 70%',onEnter:()=>el.classList.add('on'),onLeaveBack:()=>el.classList.remove('on')}));
+ }
+ return()=>steps.forEach(el=>el.classList.remove('on'));
+});
+
+/* 7. Chi tiết cao cấp cho máy có chuột: con trỏ vàng, nút hút theo chuột, ánh sáng theo chuột */
+if(fine){
+ H.classList.add('cc');
+ const ring=document.createElement('div');ring.className='cur off';ring.innerHTML='<span></span>';
+ const dot=document.createElement('div');dot.className='dot off';document.body.append(ring,dot);
+ const lab=ring.querySelector('span');
+ const rx=gsap.quickTo(ring,'x',{duration:.45,ease:'power3'}),ry=gsap.quickTo(ring,'y',{duration:.45,ease:'power3'});
+ const dx=gsap.quickTo(dot,'x',{duration:.08}),dy=gsap.quickTo(dot,'y',{duration:.08});
+ addEventListener('pointermove',e=>{
+  rx(e.clientX);ry(e.clientY);dx(e.clientX);dy(e.clientY);
+  const t=e.target;const field=t.closest&&t.closest('input,textarea,select');
+  ring.classList.toggle('off',!!field);dot.classList.toggle('off',!!field);
+  const card=t.closest&&t.closest('.card');
+  ring.classList.toggle('play',!!card);
+  ring.classList.toggle('hov',!card&&!!(t.closest&&t.closest('a,button,.tile,.step,label')));
+  lab.textContent=card?(H.dataset.lang==='en'?'Play':'Xem'):'';
+ },{passive:true});
+ H.addEventListener('mouseleave',()=>{ring.classList.add('off');dot.classList.add('off')});
+ $$('.btn,.lang,.links a,.brand').forEach(el=>{
+  const xt=gsap.quickTo(el,'x',{duration:.6,ease:'elastic.out(1,.5)'}),yt=gsap.quickTo(el,'y',{duration:.6,ease:'elastic.out(1,.5)'});
+  el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();xt((e.clientX-r.left-r.width/2)*.28);yt((e.clientY-r.top-r.height/2)*.35)});
+  el.addEventListener('pointerleave',()=>{xt(0);yt(0)});
+ });
+ document.addEventListener('pointermove',e=>{const el=e.target.closest&&e.target.closest('.tile,.step');if(!el)return;const r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px')},{passive:true});
+}
+
+/* video popup: dừng cuộn mượt, trả lại con trỏ thường */
+const dlg=$('#dlg');
+new MutationObserver(()=>{const o=dlg.open;if(lenis)o?lenis.stop():lenis.start();if(fine)H.classList.toggle('cc',!o)}).observe(dlg,{attributes:true,attributeFilter:['open']});
+
+addEventListener('load',()=>ScrollTrigger.refresh());
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>ScrollTrigger.refresh());
+})();
 </script>
 </body>
 </html>
